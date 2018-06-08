@@ -4,3 +4,15 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 
 De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems20/issues?status=new&status=open://) aan.
+
+## Opdrachten
+
+TODO!
+
+## Presentaties
+
+TODO!
+
+## Extra studiemateriaal:
+
+- [Uitwerking van opdracht 1.1.10.](priemgetallen.md)
