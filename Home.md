@@ -5,19 +5,48 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems20/issues?status=new&status=open://) aan.
 
+__Op dit moment wordt nog gewerkt aan deze Wiki. Veel links zijn nog niet actief.__ 
+
+## Cursushandleiding
+
+- [Cursushandleiding\_EMS20.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Cursushandleiding_EMS20.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_EMS20\_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Cursushandleiding_EMS20_ebook.pdf) om online te bekijken.
+
 ## Theorie per week
 
+- [Theorie\_Week\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_1.pdf) Computerarchitectuur.
+- [Theorie\_Week\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_2.pdf) Microprocessorarchitectuur.
+- [Theorie\_Week\_3.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_3.pdf) Datacommunicatie.
+- Theorie\_Week\_4.pdf Computernetwerken.
+- Theorie\_Week\_5.pdf Internet.
+- Theorie\_Week\_6.pdf Netwerken in productiesystemen.
+- Theorie\_Week\_7.pdf Security.
 
-## Opdrachten per week
+## Labopdrachten per week
 
-TODO!
+- [Opdrachten\_Week\_1\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_1.pdf) C programmeren op de CC3230S LaunchPad.
+- [Opdrachten\_Week\_1\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_2.pdf) Pointers in C.
+- [Opdrachten\_Week\_2\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_1.pdf) Structs en enums in C.
+- [Opdrachten\_Week\_2\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_2.pdf) MSP430 Assembler.
+- Opdrachten\_Week\_3\_Lab\_1.pdf GPIO (General Purpose Input Output).
+- Opdrachten\_Week\_3\_Lab\_2.pdf UART-driver en I2C-driver.
+- Opdrachten\_Week\_4\_Lab\_1.pdf RTOS 1.
+- Opdrachten\_Week\_4\_Lab\_2.pdf RTOS 2.
+- Opdrachten\_Week\_5\_Lab\_1.pdf WiFi.
+- Opdrachten\_Week\_5\_Lab\_2.pdf WiFi Sockets.
+- Eindopdracht.pdf
 
 ## Presentaties
 
+Lees, als je aan de beurt bent om de presentatie te maken eerst de [Handleiding\_maken\_presentatie](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Handleiding_maken_presentatie.pdf).
+
 - [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx)
-
-
-TODO!
+- [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_2.pptx)
+- [Figuren\_Week\_3.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_3.pptx)
+- [Figuren\_Week\_4.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_4.pptx)
+- [Figuren\_Week\_5.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_5.pptx)
+- [Figuren\_Week\_6.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_6.pptx)
+- [Figuren\_Week\_7.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_7.pptx)
 
 ## Extra studiemateriaal:
 
