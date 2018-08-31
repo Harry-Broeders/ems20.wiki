@@ -5,7 +5,7 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems20/issues?status=new&status=open://) aan.
 
-__Op dit moment wordt nog gewerkt aan deze Wiki. Veel links zijn nog niet actief.__ 
+__Op dit moment wordt nog gewerkt aan deze Wiki.__ 
 
 ## Cursushandleiding
 
@@ -38,15 +38,17 @@ __Op dit moment wordt nog gewerkt aan deze Wiki. Veel links zijn nog niet actief
 
 ## Presentaties
 
-Lees, als je aan de beurt bent om de presentatie te maken eerst de [Handleiding\_maken\_presentatie](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Handleiding_maken_presentatie.pdf).
+Lees, als je aan de beurt bent om de presentatie te maken eerst de [Handleiding\_maken\_presentatie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Handleiding_maken_presentatie.pdf).
 
-- [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx)
-- [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_2.pptx)
-- [Figuren\_Week\_3.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_3.pptx)
-- [Figuren\_Week\_4.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_4.pptx)
-- [Figuren\_Week\_5.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_5.pptx)
-- [Figuren\_Week\_6.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_6.pptx)
-- [Figuren\_Week\_7.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_7.pptx)
+Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/template_EMS20_theorie.pptx).
+
+- [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx) [EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx)
+- [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_2.pptx) EMS20\_week2\_theorie.pptx
+- [Figuren\_Week\_3.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_3.pptx) EMS20\_week3\_theorie.pptx
+- [Figuren\_Week\_4.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_4.pptx) EMS20\_week4\_theorie.pptx
+- [Figuren\_Week\_5.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_5.pptx) EMS20\_week5\_theorie.pptx
+- [Figuren\_Week\_6.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_6.pptx) EMS20\_week6\_theorie.pptx
+- [Figuren\_Week\_7.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_7.pptx) EMS20\_week7\_theorie.pptx
 
 ## Extra studiemateriaal:
 
