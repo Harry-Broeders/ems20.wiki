@@ -45,9 +45,8 @@ Type vervolgens het commando `C:\ti\ccsv8\utils\bin\gmake -f makefile.defs`.
 ![Recompile the driverlib](driverlib_02.png "Recompile the driverlib")
 
 ## Tera Term
-Je hebt een terminal emulator nodig omdat veel van de demo programma's van TI gebruik maken van een (virtuele) terminal verbinding om statusinformatie en errors te rapporteren.
+Je hebt een terminal-emulatie programma nodig omdat veel van de demoprogramma's van TI gebruik maken van een (virtuele) terminalverbinding om statusinformatie en errors te rapporteren.
 We hebben gekozen voor Tera Term omdat dit programma zelf herkent welke (virtuele) seriële poorten beschikbaar zijn.
-Je hoeft dus niet meer zelf uit te zoeken via welke COM-poort je bordje bereikbaar is.
 In de tutorials van TI wordt dit programma ook gebruikt.
 Je kunt het programma downloaden van [https://osdn.net/projects/ttssh2/releases/](https://osdn.net/projects/ttssh2/releases/).
 De installatie wijst zichzelf.
