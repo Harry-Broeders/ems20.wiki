@@ -52,5 +52,5 @@ Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](http
 
 ## Extra studiemateriaal:
 
-- [Installatiehandleiding om de benodigde software te installeren op je eigen pc.](installatie\_software.md)
+- [Installatiehandleiding om de benodigde software te installeren op je eigen pc.](installatie_software.md)
 - [Uitwerking van opdracht 1.1.10.](priemgetallen.md)
