@@ -32,8 +32,8 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 - Opdrachten\_Week\_3\_Lab\_2.pdf UART-driver en I2C-driver.
 - Opdrachten\_Week\_4\_Lab\_1.pdf RTOS 1.
 - Opdrachten\_Week\_4\_Lab\_2.pdf RTOS 2.
-- Opdrachten\_Week\_5\_Lab\_1.pdf WiFi.
-- Opdrachten\_Week\_5\_Lab\_2.pdf WiFi Sockets.
+- Opdrachten\_Week\_5\_Lab\_1.pdf WiFi Sockets.
+- Opdrachten\_Week\_5\_Lab\_2.pdf WiFi.
 - Eindopdracht.pdf
 
 ## Presentaties
