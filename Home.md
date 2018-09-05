@@ -43,6 +43,8 @@ Lees, als je aan de beurt bent om de presentatie te maken eerst de [Handleiding\
 Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/template_EMS20_theorie.pptx).
 
 - [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx) [EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx)
+[EMS20\_week1\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pptx)
+[EMS20\_week1\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pptx)
 - [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_2.pptx) EMS20\_week2\_theorie.pptx
 - [Figuren\_Week\_3.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_3.pptx) EMS20\_week3\_theorie.pptx
 - [Figuren\_Week\_4.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_4.pptx) EMS20\_week4\_theorie.pptx
