@@ -42,7 +42,9 @@ Lees, als je aan de beurt bent om de presentatie te maken eerst de [Handleiding\
 
 Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/template_EMS20_theorie.pptx).
 
-- [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx) [EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx)
+De figuren uit het boek kun je vinden in de volgende PowerPoint presentaties:
+
+- [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx) 
 [EMS20\_week1\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pptx)
 [EMS20\_week1\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pptx)
 - [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_2.pptx) EMS20\_week2\_theorie.pptx
@@ -51,6 +53,18 @@ Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](http
 - [Figuren\_Week\_5.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_5.pptx) EMS20\_week5\_theorie.pptx
 - [Figuren\_Week\_6.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_6.pptx) EMS20\_week6\_theorie.pptx
 - [Figuren\_Week\_7.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_7.pptx) EMS20\_week7\_theorie.pptx
+
+De in de theorielessen gegeven presentaties kun je hier vinden:
+
+- [EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx) [EMS20\_week1\_theorie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pdf)
+- EMS20\_week2\_theorie.pptx EMS20\_week2\_theorie.pdf
+- EMS20\_week3\_theorie.pptx EMS20\_week3\_theorie.pdf
+- EMS20\_week4\_theorie.pptx EMS20\_week4\_theorie.pdf
+- EMS20\_week5\_theorie.pptx EMS20\_week5\_theorie.pdf
+- EMS20\_week6\_theorie.pptx EMS20\_week6\_theorie.pdf
+- EMS20\_week7\_theorie.pptx EMS20\_week7\_theorie.pdf
+
+
 
 ## Extra studiemateriaal:
 
