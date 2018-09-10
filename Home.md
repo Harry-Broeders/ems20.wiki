@@ -15,7 +15,7 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 ## Theorie per week
 
 - [Theorie\_Week\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_1.pdf) Computerarchitectuur.
-- [Theorie\_Week\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_2.pdf) Microprocessorarchitectuur.
+- [Theorie\_Week\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_2.pdf) Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.3 A en B, 2.5, 2.9, 2.12, 2.13, 2.15, 2.18, 2.21 en 2.24.
 - [Theorie\_Week\_3.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Theorie_Week_3.pdf) Datacommunicatie.
 - Theorie\_Week\_4.pdf Computernetwerken.
 - Theorie\_Week\_5.pdf Internet.
