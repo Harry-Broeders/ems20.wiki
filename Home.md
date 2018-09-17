@@ -24,18 +24,19 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 | Theorie\_Week\_7.pdf| Security.||
 
 ## Labopdrachten per week
-
-- [Opdrachten\_Week\_1\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_1.pdf) C programmeren op de CC3230S LaunchPad.
-- [Opdrachten\_Week\_1\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_2.pdf) Pointers in C.
-- [Opdrachten\_Week\_2\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_1.pdf) Structs en enums in C.
-- [Opdrachten\_Week\_2\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_2.pdf) MSP430 Assembler.
-- Opdrachten\_Week\_3\_Lab\_1.pdf GPIO (General Purpose Input Output).
-- Opdrachten\_Week\_3\_Lab\_2.pdf UART-driver en I2C-driver.
-- Opdrachten\_Week\_4\_Lab\_1.pdf RTOS 1.
-- Opdrachten\_Week\_4\_Lab\_2.pdf RTOS 2.
-- Opdrachten\_Week\_5\_Lab\_1.pdf WiFi Sockets.
-- Opdrachten\_Week\_5\_Lab\_2.pdf WiFi.
-- Eindopdracht.pdf
+|Opdrachten|Onderwerp|
+|---|---|
+|[Opdrachten\_Week\_1\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_1.pdf)| C programmeren op de CC3230S LaunchPad.|
+|[Opdrachten\_Week\_1\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_2.pdf) |Pointers in C.|
+|[Opdrachten\_Week\_2\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_1.pdf) |Structs en enums in C.|
+|[Opdrachten\_Week\_2\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_2.pdf) |MSP430 Assembler.|
+|Opdrachten\_Week\_3\_Lab\_1.pdf| GPIO (General Purpose Input Output).|
+|Opdrachten\_Week\_3\_Lab\_2.pdf| UART-driver en I2C-driver.|
+|Opdrachten\_Week\_4\_Lab\_1.pdf| RTOS 1.|
+|Opdrachten\_Week\_4\_Lab\_2.pdf| RTOS 2.|
+|Opdrachten\_Week\_5\_Lab\_1.pdf| WiFi Sockets.|
+|Opdrachten\_Week\_5\_Lab\_2.pdf| WiFi.|
+|Eindopdracht.pdf||
 
 ## Presentaties
 
@@ -65,12 +66,14 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 De in de labs gegeven presentaties kun je hier vinden:
 
-- [EMS20\_week1\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pptx) [EMS20\_week1\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pdf)
-- [EMS20\_week1\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pptx) [EMS20\_week1\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pdf)
-- [EMS20\_week2\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pptx) [EMS20\_week2\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pdf) Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).
-- [EMS20\_week2\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pptx) [EMS20\_week2\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pdf)
-- EMS20\_week3\_lab1.pptx EMS20\_week3\_lab1.pdf
-- EMS20\_week3\_lab2.pptx EMS20\_week3\_lab2.pdf
+|Powerpoint|PDF|Opmerking|
+|---|---|---|
+|[EMS20\_week1\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pptx) |[EMS20\_week1\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pdf)||
+|[EMS20\_week1\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pptx) |[EMS20\_week1\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pdf)||
+|[EMS20\_week2\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pptx) |[EMS20\_week2\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pdf)| Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
+|[EMS20\_week2\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pdf)||
+|EMS20\_week3\_lab1.pptx EMS20\_week3\_lab1.pdf|||
+|EMS20\_week3\_lab2.pptx EMS20\_week3\_lab2.pdf|||
 
 ## Extra studiemateriaal:
 
