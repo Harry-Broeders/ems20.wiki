@@ -56,13 +56,15 @@ De figuren uit het boek kun je vinden in de volgende PowerPoint presentaties:
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
 
-- [EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx) [EMS20\_week1\_theorie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pdf)
-- [EMS20\_week2\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pptx) [EMS20\_week2\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pdf)
-- EMS20\_week3\_theorie.pptx EMS20\_week3\_theorie.pdf
-- EMS20\_week4\_theorie.pptx EMS20\_week4\_theorie.pdf
-- EMS20\_week5\_theorie.pptx EMS20\_week5\_theorie.pdf
-- EMS20\_week6\_theorie.pptx EMS20\_week6\_theorie.pdf
-- EMS20\_week7\_theorie.pptx EMS20\_week7\_theorie.pdf
+|Powerpoint|PDF|Opmerking| 
+|---|---|---| 
+|[EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pdf)|
+|[EMS20\_week2\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pptx) |[EMS20\_week2\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pdf)|
+|[EMS20\_week3\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_theorie_klas3a.pptx) |[EMS20\_week3\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_theorie_klas3a.pdf)|
+|EMS20\_week4\_theorie.pptx |EMS20\_week4\_theorie.pdf|
+|EMS20\_week5\_theorie.pptx |EMS20\_week5\_theorie.pdf|
+|EMS20\_week6\_theorie.pptx |EMS20\_week6\_theorie.pdf|
+|EMS20\_week7\_theorie.pptx |EMS20\_week7\_theorie.pdf|
 
 De in de labs gegeven presentaties kun je hier vinden:
 
