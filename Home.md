@@ -30,8 +30,8 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 |[Opdrachten\_Week\_1\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_1_Lab_2.pdf) |Pointers in C.|
 |[Opdrachten\_Week\_2\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_1.pdf) |Structs en enums in C.|
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_2_Lab_2.pdf) |MSP430 Assembler.|
-|Opdrachten\_Week\_3\_Lab\_1.pdf| GPIO (General Purpose Input Output).|
-|Opdrachten\_Week\_3\_Lab\_2.pdf| UART-driver en I2C-driver.|
+|[Opdrachten\_Week\_3\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_3_Lab_1.pdf)| GPIO (General Purpose Input Output).|
+|[Opdrachten\_Week\_3\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_3_Lab_2.pdf)| UART-driver en I2C-driver.|
 |Opdrachten\_Week\_4\_Lab\_1.pdf| RTOS 1.|
 |Opdrachten\_Week\_4\_Lab\_2.pdf| RTOS 2.|
 |Opdrachten\_Week\_5\_Lab\_1.pdf| WiFi Sockets.|
