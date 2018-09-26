@@ -75,7 +75,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 |[EMS20\_week2\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pptx) |[EMS20\_week2\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pdf)| Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
 |[EMS20\_week2\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pdf)||
 |[EMS20\_week3\_lab1_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_lab1_lab2.pdf)||
-|EMS20\_week4\_lab1.pptx| EMS20\_week4\_lab1.pdf||
+|[EMS20\_week4\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab1.pptx)| [EMS20\_week4\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab1.pdf)||
 
 ## Extra studiemateriaal:
 
