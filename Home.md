@@ -33,7 +33,7 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 |[Opdrachten\_Week\_3\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_3_Lab_1.pdf)| GPIO (General Purpose Input Output).|
 |[Opdrachten\_Week\_3\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_3_Lab_2.pdf)| UART-driver en I2C-driver.|
 |[Opdrachten\_Week\_4\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
-|Opdrachten\_Week\_4\_Lab\_2.pdf| Pthreads.|
+|[Opdrachten\_Week\_4\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
 |Opdrachten\_Week\_5\_Lab\_1.pdf| WiFi Sockets.|
 |Opdrachten\_Week\_5\_Lab\_2.pdf| WiFi.|
 |Eindopdracht.pdf||
@@ -76,6 +76,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 |[EMS20\_week2\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pdf)||
 |[EMS20\_week3\_lab1_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_lab1_lab2.pdf)||
 |[EMS20\_week4\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab1.pptx)| [EMS20\_week4\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab1.pdf)||
+|[EMS20\_week4\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab2.pptx)| [EMS20\_week4\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab2.pdf)||
 
 ## Extra studiemateriaal:
 
