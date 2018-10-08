@@ -62,8 +62,8 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |[EMS20\_week2\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pptx) |[EMS20\_week2\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pdf)|
 |[EMS20\_week3\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_theorie_klas3a.pptx) |[EMS20\_week3\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_theorie_klas3a.pdf)|
 |[EMS20\_week4\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pptx) |[EMS20\_week4\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pdf)|
-|[EMS20\_week4\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pptx) |[EMS20\_week4\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pdf)|
-|[EMS20\_week4\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pptx) |[EMS20\_week4\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pdf)|
+|[EMS20\_week5\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week5_theorie_klas3a.pptx) |[EMS20\_week5\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week5_theorie_klas3a.pdf)|
+|[EMS20\_week6\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week6_theorie_klas3a.pptx) |[EMS20\_week6\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week6_theorie_klas3a.pdf)|
 |EMS20\_week7\_theorie.pptx |EMS20\_week7\_theorie.pdf|
 
 De in de labs gegeven presentaties kun je hier vinden:
