@@ -12,6 +12,9 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 - [Cursushandleiding\_EMS20.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Cursushandleiding_EMS20.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_EMS20\_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Cursushandleiding_EMS20_ebook.pdf) om online te bekijken.
 
+## Eindropacht
+De eindopdracht kun je hier [downloaden](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Eindopdracht_EMS20.pdf).
+
 ## Theorie per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
@@ -36,7 +39,7 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 |[Opdrachten\_Week\_4\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_4_Lab_2.pdf) Versie 1.1.| Pthreads.|
 |[Opdrachten\_Week\_5\_Lab\_1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_5_Lab_1.pdf) of voor thuis [Opdrachten\_Week\_5\_Lab\_1_Home.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_5_Lab_1_Home.pdf) Versie 1.2.| WiFi (Sockets).|
 |[Opdrachten\_Week\_5\_Lab\_2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Opdrachten_Week_5_Lab_2.pdf)| WiFi (IoT).|
-|Eindopdracht.pdf||
+|[Eindopdracht_EMS20.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Eindopdracht_EMS20.pdf)| De eindopdracht|
 
 ## Presentaties
 
