@@ -13,7 +13,7 @@ __Op dit moment wordt nog gewerkt aan deze Wiki.__
 - [Cursushandleiding\_EMS20\_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Cursushandleiding/Cursushandleiding_EMS20_ebook.pdf) om online te bekijken.
 
 ## Eindropacht
-De eindopdracht kun je hier [downloaden](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Eindopdracht_EMS20.pdf).
+De eindopdracht kun je hier [downloaden](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Opdrachten/Eindopdracht.pdf).
 
 ## Theorie per week
 |Vragen|Onderwerp|Antwoorden|
@@ -45,41 +45,41 @@ De eindopdracht kun je hier [downloaden](https://bitbucket.org/HR_ELEKTRO/ems20/
 
 Lees, als je aan de beurt bent om de presentatie te maken eerst de [Handleiding\_maken\_presentatie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Theorie/Handleiding_maken_presentatie.pdf).
 
-Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/template_EMS20_theorie.pptx).
+Hier is een template die je kunt gebruiken: [template\_EMS20\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/template_EMS20_theorie.pptx).
 
 De figuren uit het boek kun je vinden in de volgende PowerPoint presentaties:
 
-- [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_1.pptx)
-- [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_2.pptx)
-- [Figuren\_Week\_3.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_3.pptx)
-- [Figuren\_Week\_4.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_4.pptx)
-- [Figuren\_Week\_5.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_5.pptx)
-- [Figuren\_Week\_6.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_6.pptx)
-- [Figuren\_Week\_7.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/Figuren_Week_7.pptx)
+- [Figuren\_Week\_1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_1.pptx)
+- [Figuren\_Week\_2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_2.pptx)
+- [Figuren\_Week\_3.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_3.pptx)
+- [Figuren\_Week\_4.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_4.pptx)
+- [Figuren\_Week\_5.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_5.pptx)
+- [Figuren\_Week\_6.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_6.pptx)
+- [Figuren\_Week\_7.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/Figuren_Week_7.pptx)
 
 De in de theorielessen gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_theorie.pdf)|
-|[EMS20\_week2\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pptx) |[EMS20\_week2\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_theorie_klas3a.pdf)|
-|[EMS20\_week3\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_theorie_klas3a.pptx) |[EMS20\_week3\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_theorie_klas3a.pdf)|
-|[EMS20\_week4\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pptx) |[EMS20\_week4\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_theorie_klas3a.pdf)|
-|[EMS20\_week5\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week5_theorie_klas3a.pptx) |[EMS20\_week5\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week5_theorie_klas3a.pdf)|
-|[EMS20\_week6\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week6_theorie_klas3a.pptx) |[EMS20\_week6\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week6_theorie_klas3a.pdf)|
-|[EMS20\_week7\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week7_theorie_klas3a.pptx) |[EMS20\_week7\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week7_theorie_klas3a.pdf)|
+|[EMS20\_week1\_theorie.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week1_theorie.pdf)|
+|[EMS20\_week2\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_theorie_klas3a.pptx) |[EMS20\_week2\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_theorie_klas3a.pdf)|
+|[EMS20\_week3\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week3_theorie_klas3a.pptx) |[EMS20\_week3\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week3_theorie_klas3a.pdf)|
+|[EMS20\_week4\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week4_theorie_klas3a.pptx) |[EMS20\_week4\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week4_theorie_klas3a.pdf)|
+|[EMS20\_week5\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week5_theorie_klas3a.pptx) |[EMS20\_week5\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week5_theorie_klas3a.pdf)|
+|[EMS20\_week6\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week6_theorie_klas3a.pptx) |[EMS20\_week6\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week6_theorie_klas3a.pdf)|
+|[EMS20\_week7\_theorie\_klas3a.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week7_theorie_klas3a.pptx) |[EMS20\_week7\_theorie\_klas3a.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week7_theorie_klas3a.pdf)|
 
 De in de labs gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[EMS20\_week1\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pptx) |[EMS20\_week1\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab1.pdf)||
-|[EMS20\_week1\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pptx) |[EMS20\_week1\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week1_lab2.pdf)||
-|[EMS20\_week2\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pptx) |[EMS20\_week2\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab1.pdf)|Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
-|[EMS20\_week2\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week2_lab2.pdf)||
-|[EMS20\_week3\_lab1_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week3_lab1_lab2.pdf)||
-|[EMS20\_week4\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab1.pptx)| [EMS20\_week4\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab1.pdf)||
-|[EMS20\_week4\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab2.pptx)| [EMS20\_week4\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/downloads/EMS20_week4_lab2.pdf)|Voorbeeldprogramma met functiepointer: [functiePointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointer.c). Voorbeeld met functiepointer (verkorte schrijfwijze): [functiePointerAfko.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointerAfko.c). Voorbeeld functiepointer als parameter: [printTabel.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/printTabel.c). Voorbeeld met `void`-pointer: [voidPointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/voidPointer.c). Voorbeeld met pthreads: [thread1.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread1.c). Voorbeeld met pthreads met `void *`-parameter: [thread2.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread2.c). Voorbeeld met mqueue: [thread3.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread3.c). Voorbeeld met mqueue met twee producers: [thread4.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread4.c).|
+|[EMS20\_week1\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week1_lab1.pptx) |[EMS20\_week1\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week1_lab1.pdf)||
+|[EMS20\_week1\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week1_lab2.pptx) |[EMS20\_week1\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week1_lab2.pdf)|In de les uitgereikte handout: [EMS20_handout_week1_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_handout_week1_lab2.pdf)|
+|[EMS20\_week2\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pptx) |[EMS20\_week2\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab1.pdf)|Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
+|[EMS20\_week2\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week2_lab2.pdf)||
+|[EMS20\_week3\_lab1_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week3_lab1_lab2.pdf)||
+|[EMS20\_week4\_lab1.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week4_lab1.pptx)| [EMS20\_week4\_lab1.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week4_lab1.pdf)||
+|[EMS20\_week4\_lab2.pptx](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week4_lab2.pptx)| [EMS20\_week4\_lab2.pdf](https://bitbucket.org/HR_ELEKTRO/ems20/wiki/Presentaties/EMS20_week4_lab2.pdf)|Voorbeeldprogramma met functiepointer: [functiePointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointer.c). Voorbeeld met functiepointer (verkorte schrijfwijze): [functiePointerAfko.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointerAfko.c). Voorbeeld functiepointer als parameter: [printTabel.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/printTabel.c). Voorbeeld met `void`-pointer: [voidPointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/voidPointer.c). Voorbeeld met pthreads: [thread1.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread1.c). Voorbeeld met pthreads met `void *`-parameter: [thread2.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread2.c). Voorbeeld met mqueue: [thread3.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread3.c). Voorbeeld met mqueue met twee producers: [thread4.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread4.c).|
 
 ## Extra studiemateriaal:
 
