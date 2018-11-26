@@ -5,7 +5,6 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems20/issues) aan.
 
-<!--__Op dit moment wordt nog gewerkt aan deze Wiki.__--> 
 ## Cursushandleiding
 
 - [Cursushandleiding\_EMS20.pdf](Cursushandleiding/Cursushandleiding_EMS20.pdf) om dubbelzijdig af te drukken.
