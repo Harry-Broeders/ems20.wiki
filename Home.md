@@ -5,15 +5,21 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 De informatie in dit repository is zoals alle mensenwerk niet
 foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/ems20/issues) aan.
 
-__Op dit moment wordt nog gewerkt aan deze Wiki.__ 
-
+<!--__Op dit moment wordt nog gewerkt aan deze Wiki.__--> 
 ## Cursushandleiding
 
 - [Cursushandleiding\_EMS20.pdf](Cursushandleiding/Cursushandleiding_EMS20.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_EMS20\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS20_ebook.pdf) om online te bekijken.
 
-## Eindropacht
-De eindopdracht kun je hier [downloaden](Opdrachten/Eindopdracht.pdf).
+## Tentamen
+
+- Tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20.pdf](Tentamens/T1_2018_ELEMS20.pdf).
+- Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_uitw.pdf](Tentamens/T1_2018_ELEMS20_uitw.pdf).
+
+## Eindopdracht
+
+- De eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht.pdf](Opdrachten/Eindopdracht.pdf).
+- De herkansing van de eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht - Herk.pdf](Opdrachten/Eindopdracht - Herk.pdf). 
 
 ## Theorie per week
 |Vragen|Onderwerp|Antwoorden|
