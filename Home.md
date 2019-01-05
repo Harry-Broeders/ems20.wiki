@@ -12,8 +12,8 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 
 ## Tentamen
 
-- Tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20.pdf](Tentamens/T1_2018_ELEMS20.pdf).
-- Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_uitw.pdf](Tentamens/T1_2018_ELEMS20_uitw.pdf).
+- Tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_BroJZ_opgaven.pdf](Tentamens/T1_2018_ELEMS20_BroJZ_opgaven.pdf).
+- Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_BroJZ_met_antwoorden.pdf](Tentamens/T1_2018_ELEMS20_BroJZ_met_antwoorden.pdf).
 
 ## Eindopdracht
 
