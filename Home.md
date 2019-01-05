@@ -18,7 +18,7 @@ foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedba
 ## Eindopdracht
 
 - De eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht.pdf](Opdrachten/Eindopdracht.pdf).
-- De herkansing van de eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht - Herk.pdf](Opdrachten/Eindopdracht - Herk.pdf). 
+- De herkansing van de eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht-Herk.pdf](Opdrachten/Eindopdracht-Herk.pdf). 
 
 ## Theorie per week
 |Vragen|Onderwerp|Antwoorden|
