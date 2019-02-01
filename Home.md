@@ -13,6 +13,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 - Tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_BroJZ_opgaven.pdf](Tentamens/T1_2018_ELEMS20_BroJZ_opgaven.pdf).
 - Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_BroJZ_met_antwoorden.pdf](Tentamens/T1_2018_ELEMS20_BroJZ_met_antwoorden.pdf).
+- Hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEMS20_VersD_opgaven.pdf](Tentamens/HT1_2018_ELEMS20_VersD_opgaven.pdf).
+- Uitwerking hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEMS20_VersD_met_antwoorden.pdf](Tentamens/HT1_2018_ELEMS20_VersD_met_antwoorden.pdf).
 
 ## Eindopdracht
 
