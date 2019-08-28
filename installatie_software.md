@@ -30,12 +30,21 @@ Vink ook de "SimpleLink Academy" optie aan.
 ## Compileer de driverlib
 Om programma's die gebruik maken van de driverlib (onderdeel van de SimpleLink SDK) stap voor stap te kunnen debuggen, moet de driverlib opnieuw gecompileerd worden.
 
-Importeer het driverlib CCS Project vanuit het directory waar de laatste versie van de simplelink\_cc32xx\_sdk geïnstalleerd is, onder .\**SDK_DIR**\source\ti\devices\cc32xx.
+Kies in het menu van CCS voor "Project" en vervolgens voor "Import CCS projects...".
+
+Klik op de "Browse" knop en selecteer het directory waar de laatste versie van de simplelink\_cc32xx\_sdk geïnstalleerd is, onder `C:\ti\simplelink_cc32xx_sdk_3_20_00_06\source\ti\devices\cc32xx`.
 
 ![Recompile the driverlib](driverlib_101.png "Recompile the driverlib")
+
+Klik op "Select Folder".
+
 ![Recompile the driverlib](driverlib_102.png "Recompile the driverlib")
 
-Bouw na het importeren het driverlib project door op het hamertje te klikken. 
+Klik op "Finish".
+
+Kies in het menu voor "Project" en vervolgens voor "Build Project".
+
+Wacht tot het bericht `**** Build Finished ****` verschijnt in het Console window. 
 
 ## Tera Term
 Je hebt een terminal-emulatie programma nodig omdat veel van de demoprogramma's van TI gebruik maken van een (virtuele) terminalverbinding om statusinformatie en errors te rapporteren.
