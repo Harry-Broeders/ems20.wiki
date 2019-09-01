@@ -9,17 +9,16 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Cursushandleiding\_EMS20.pdf](Cursushandleiding/Cursushandleiding_EMS20.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_EMS20\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS20_ebook.pdf) om online te bekijken.
 
-## Eindopdracht
-
-- De eindopdracht voor studiejaar 2019 - 2020: (*volgt nog*). 
-
-## Theorie per week
+## Theorieopgaven per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
-|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur|[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)|
+|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.5, 1.6, 1.8 en 1.9.|... *volgt na les van week 2.*|
 |... *rest volgt nog* |...|..|
 
+Elke week moet je samen met een andere student één theorieopgave behandelen in de les. Lees daarom eerst: [Handleiding_maken_uitwerking.pdf](Theorie/Handleiding_maken_uitwerking.pdf). 
+
 ## Labopdrachten per week
+
 |Opdrachten|Onderwerp|
 |---|---|
 |[Opdrachten\_Week\_1\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)| C programmeren op de CC3230S LaunchPad.|
@@ -42,8 +41,12 @@ De in de labs gegeven presentaties kun je hier vinden:
 |[EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx) |[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf)||
 |... *rest volgt nog* ||
 
+## Eindopdracht
+
+- De eindopdracht voor studiejaar 2019 - 2020: (*volgt nog*). 
+
 ## Extra studiemateriaal:
 
 - [Installatiehandleiding om de benodigde software te installeren op je eigen pc.](installatie_software.md)
-- [Uitwerking van opdracht 1.1.10.](priemgetallen.md)
-- Extra informatie over het gebuik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
+- [Uitwerking van labopdracht 1.1.10.](priemgetallen.md)
+- Extra informatie over het gebruik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
