@@ -12,7 +12,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Theorieopgaven per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
-|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.5, 1.6, 1.8 en 1.9.|... *volgt na les van week 2.*|
+|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|... *volgt na les van week 2.*|
 |... *rest volgt nog* |...|..|
 
 Elke week moet je samen met een andere student één theorieopgave behandelen in de les. Lees daarom eerst: [Handleiding_maken_uitwerking.pdf](Theorie/Handleiding_maken_uitwerking.pdf). 
