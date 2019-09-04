@@ -23,6 +23,8 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
 |---|---|
 |[Opdrachten\_Week\_1\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)| C programmeren op de CC3230S LaunchPad.|
 |[Opdrachten\_Week\_1\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_1_Lab_2.pdf) |Pointers in C.|
+|[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
+|[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf) |MSP430 assembler.|
 |... *rest volgt nog* |...|
 
 ## Presentaties
