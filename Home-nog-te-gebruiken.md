@@ -13,7 +13,8 @@
 ## Theorie per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
-|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) |Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.3 A en B, 2.5, 2.9, 2.12, 2.13, 2.15, 2.18, 2.21 en 2.24.|[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|
+|||[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)|
+|||[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|
 | [Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf)| Datacommunicatie. Maak in ieder geval opgave 3.1, 3.2, 3.4, 3.5, 3.6, 3.9, 3.11, 3.12, 3.13 en 3.18.|[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|
 |[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf)| Computernetwerken. Maak in ieder geval opgave 4.3, 4.4, 4.6, 4.7, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|[Antwoorden\_Week\_4.pdf](Theorie/Antwoorden_Week_4.pdf)|
 | [Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) | Internet.|[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|

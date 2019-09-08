@@ -13,13 +13,15 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
 |[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|... *volgt na les van week 2.*|
-|... *rest volgt nog* |...|..|
+|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) |Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23.|... *volgt na les van week 3.*|
 
 Elke week moet je samen met een andere student één theorieopgave behandelen in de les. 
 
 - Lees daarom eerst: [Handleiding_maken_uitwerking.pdf](Theorie/Handleiding_maken_uitwerking.pdf).
 - De groepsindeling kun je hier vinden: [Groepjes_theorie.pdf](Theorie/Groepjes_theorie.pdf). 
-- Welke opgave jouw groepje moet voorbereiden kun je hier vinden: [EMS20_week1_indeling.pdf](Theorie/EMS20_week1_indeling.pdf).
+- Welke opgave jouw groepje moet voorbereiden kun je hier vinden: 
+    - [EMS20_week1_indeling.pdf](Theorie/EMS20_week1_indeling.pdf).
+    - [EMS20_week2_indeling.pdf](Theorie/EMS20_week2_indeling.pdf).
 
 ## Labopdrachten per week
 
@@ -38,6 +40,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
 |[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)|
+|[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx) |[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|
 |... *rest volgt nog* ||
 
 De in de labs gegeven presentaties kun je hier vinden:
