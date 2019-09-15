@@ -31,6 +31,7 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
 |[Opdrachten\_Week\_1\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_1_Lab_2.pdf) |Pointers in C.|
 |[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf) |MSP430 assembler.|
+|[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)| GPIO (General Purpose Input Output).|
 |... *rest volgt nog* |...|
 
 ## Presentaties
