@@ -41,9 +41,10 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)|
-|[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx) |[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|
-|... *rest volgt nog* ||
+|[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)||
+|[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx) |[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)||
+|[EMS20\_week3\_theorie.pptx](Presentaties/EMS20_week3_theorie.pptx) |[EMS20\_week3\_theorie.pdf](Presentaties/EMS20_week3_theorie.pdf)|SPICE simulatie: [bandbreedte\_vs\_doorvoersnelheid\_spice.asc](bandbreedte_vs_doorvoersnelheid_spice.asc)|
+|... *rest volgt nog* |||
 
 De in de labs gegeven presentaties kun je hier vinden:
 
