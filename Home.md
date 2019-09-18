@@ -23,6 +23,7 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
 - Welke opgave jouw groepje moet voorbereiden kun je hier vinden: 
     - [EMS20_week1_indeling.pdf](Theorie/EMS20_week1_indeling.pdf).
     - [EMS20_week2_indeling.pdf](Theorie/EMS20_week2_indeling.pdf).
+    - [EMS20_week3_indeling.pdf](Theorie/EMS20_week3_indeling.pdf).
 
 ## Labopdrachten per week
 
