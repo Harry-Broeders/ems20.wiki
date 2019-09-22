@@ -56,7 +56,10 @@ De in de labs gegeven presentaties kun je hier vinden:
 |[EMS20\_week1\_lab2.pptx](Presentaties/EMS20_week1_lab2.pptx) |[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf)|In de les uitgereikte handout: [EMS20_handout_week1_lab2.pdf](Presentaties/EMS20_handout_week1_lab2.pdf)|
 |[EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx) |[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf)|Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
 |[EMS20\_week2\_lab2.pptx](Presentaties/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf)||
-|[EMS20\_week3\_lab1_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf)|||... *rest volgt nog* ||
+|[EMS20\_week3\_lab1_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf)||
+|[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
+|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
+|... *rest volgt nog* ||
 
 ## Eindopdracht
 
