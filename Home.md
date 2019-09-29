@@ -41,7 +41,8 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
 |[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)| UART-driver en I2C-driver.|
 |[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
 |[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
-|... *rest volgt nog* |...|
+|[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf) of voor thuis [Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)| WiFi (Sockets).|
+|[Opdrachten\_Week\_5\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)| WiFi (IoT).|
 
 ## Presentaties
 
