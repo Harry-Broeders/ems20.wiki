@@ -56,7 +56,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx) |[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|Microprocessorarchitectuur.|
 |[EMS20\_week3\_theorie.pptx](Presentaties/EMS20_week3_theorie.pptx) |[EMS20\_week3\_theorie.pdf](Presentaties/EMS20_week3_theorie.pdf)|Datacommunicatie. SPICE simulatie: [bandbreedte\_vs\_doorvoersnelheid\_spice.asc](Presentaties/bandbreedte_vs_doorvoersnelheid_spice.asc)|
 |[EMS20\_week4\_theorie.pptx](Presentaties/EMS20_week4_theorie.pptx) |[EMS20\_week4\_theorie.pdf](Presentaties/EMS20_week4_theorie.pdf)|Computernetwerken.|
-|[EMS20\_week5\_theorie.pptx](Presentaties/EMS20_week5_theorie.pptx) |[EMS20\_week5\_theorie.pdf](Presentaties/EMS20_week5_theorie.pdf)|Computernetwerken.|
+|[EMS20\_week5\_theorie.pptx](Presentaties/EMS20_week5_theorie.pptx) |[EMS20\_week5\_theorie.pdf](Presentaties/EMS20_week5_theorie.pdf)|Internet.|
 |... *rest volgt nog* |||
 
 De in de labs gegeven presentaties kun je hier vinden:
