@@ -17,7 +17,7 @@
 ||||
 ||||
 |||[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|
-|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)| Netwerken in productiesystemen.|[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
+|||[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
 |[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf)| Security.|[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|
 
 ## Labopdrachten per week
