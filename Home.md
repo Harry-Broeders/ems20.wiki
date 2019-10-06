@@ -74,7 +74,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 
 ## Eindopdracht
 
-- De eindopdracht voor studiejaar 2019 - 2020: (*volgt nog*). 
+- De eindopdracht voor studiejaar 2019 - 2020: [Eindopdracht_2019.pdf](Opdrachten/Eindopdracht_2019.pdf). 
 
 ## Extra studiemateriaal:
 
