@@ -1,10 +1,6 @@
 ## Tentamen
 
-- Tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_BroJZ_opgaven.pdf](Tentamens/T1_2018_ELEMS20_BroJZ_opgaven.pdf).
-- Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEMS20_BroJZ_met_antwoorden.pdf](Tentamens/T1_2018_ELEMS20_BroJZ_met_antwoorden.pdf).
-- Hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEMS20_VersD_opgaven.pdf](Tentamens/HT1_2018_ELEMS20_VersD_opgaven.pdf).
-- Uitwerking hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEMS20_VersD_met_antwoorden.pdf](Tentamens/HT1_2018_ELEMS20_VersD_met_antwoorden.pdf).
-
+- Tentamen studiejaar 2018 - 2019: 
 ## Eindopdracht
 
 - De herkansing van de eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht-Herk.pdf](Opdrachten/Eindopdracht-Herk.pdf). 
@@ -16,7 +12,7 @@
 ||||
 ||||
 ||||
-|||[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|
+||||
 |||[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
 |[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf)| Security.|[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|
 

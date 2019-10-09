@@ -16,8 +16,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 |[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) |Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23.|[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|
 | [Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf)| Datacommunicatie. Maak in ieder geval opgave 3.6, 3.12 en 3.13.|[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|
 |[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf)| Computernetwerken. Maak in ieder geval opgave 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|[Antwoorden\_Week\_4.pdf](Theorie/Antwoorden_Week_4.pdf)|
-| [Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) | Internet. Maak in ieder geval opgave 5.4, 5.5, 5.11 en 5.12.|.. *volgt na les van week 6.*|
-[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)| Netwerken in productiesystemen. Maak in ieder geval opgave 6.2, 6.3, 6.10 en 6.12.|.. *volgt na les van week 7.*|
+| [Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) | Internet. Maak in ieder geval opgave 5.4, 5.5, 5.11 en 5.12.|[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|
+|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)| Netwerken in productiesystemen. Maak in ieder geval opgave 6.2, 6.3, 6.10 en 6.12.|... *volgt na les van week 7.*|
 |... *rest volgt nog* |...|
 
 Elke week moet je samen met een andere student één theorieopgave behandelen in de les. 
@@ -34,6 +34,8 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
     - ... *rest volgt nog* 
 
 ## Labopdrachten per week
+
+Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf)  
 
 |Opdrachten|Onderwerp|
 |---|---|
@@ -77,7 +79,18 @@ De in de labs gegeven presentaties kun je hier vinden:
 
 ## Eindopdracht
 
+In de eindopdracht worden de [leerdoelen](Opdrachten\_Leerdoelen.pdf) die in de labs zijn behandeld getoetst.
+
 - De eindopdracht voor studiejaar 2019 - 2020: [Eindopdracht_2019.pdf](Opdrachten/Eindopdracht_2019.pdf). 
+
+## Tentamen
+
+Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* boek gebruikt mocht worden. In studiejaar 2019 - 2020 mag dit wel.
+
+- Tentamen studiejaar 2018 - 2019: [T1_2018_ELEEMS20_opgaven.pdf](Tentamens/T1_2018_ELEEMS20_opgaven.pdf).
+- Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2018_ELEEMS20_met_antwoorden.pdf).
+- Hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEEMS20_opgaven.pdf](Tentamens/HT1_2018_ELEMS20_opgaven.pdf).
+- Uitwerking hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2018_ELEMS20_Vmet_antwoorden.pdf).
 
 ## Extra studiemateriaal:
 
