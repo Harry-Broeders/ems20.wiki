@@ -89,8 +89,8 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 
 - Tentamen studiejaar 2018 - 2019: [T1_2018_ELEEMS20_opgaven.pdf](Tentamens/T1_2018_ELEEMS20_opgaven.pdf).
 - Uitwerking tentamen studiejaar 2018 - 2019: [T1_2018_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2018_ELEEMS20_met_antwoorden.pdf).
-- Hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEEMS20_opgaven.pdf](Tentamens/HT1_2018_ELEMS20_opgaven.pdf).
-- Uitwerking hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2018_ELEMS20_Vmet_antwoorden.pdf).
+- Hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEEMS20_opgaven.pdf](Tentamens/HT1_2018_ELEEMS20_opgaven.pdf).
+- Uitwerking hertentamen studiejaar 2018 - 2019: [HT1_2018_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2018_ELEEMS20_met_antwoorden.pdf).
 
 ## Extra studiemateriaal:
 
