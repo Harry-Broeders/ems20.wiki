@@ -79,7 +79,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 
 ## Eindopdracht
 
-In de eindopdracht worden de [leerdoelen](Opdrachten\_Leerdoelen.pdf) die in de labs zijn behandeld getoetst.
+In de eindopdracht worden de [leerdoelen](Opdrachten_Leerdoelen.pdf) die in de labs zijn behandeld getoetst.
 
 - De eindopdracht voor studiejaar 2019 - 2020: [Eindopdracht_2019.pdf](Opdrachten/Eindopdracht_2019.pdf). 
 
