@@ -12,11 +12,19 @@ De volgende software moet geïnstalleerd worden.
 ## Code Composer Studio
 Deze Integrated Development Environment (IDE) zul je gebruiken om software te ontwikkken voor de CC3220S en kan gedownload worden van [http://processors.wiki.ti.com/index.php/Download_CCS](http://processors.wiki.ti.com/index.php/Download_CCS#Download_the_latest_CCS).
 
-Start de installatie. Nadat je de licentievoorwaarden hebt geaccepteerd en een installatiedirectory hebt gekozen, moet je de productfamilie kiezen die je wilt installeren.
-Je moet hier "SimpleLink™ Wi-Fi® CC32xx Wireless MCUs" selecteren.
+Start de installatie. 
+Nadat je de licentievoorwaarden hebt geaccepteerd kun je een installatiedirectory kiezen. 
+Wij adviseren je om het default door CCS gekozen directory te gebruiken. 
+Let er, als je zelf een installatiedirectory opgeeft, op dat er **geen spaties** in de padnaam mogen voorkomen!
+
+Vervolgens moet je de productfamilie kiezen die je wilt installeren.
+Je moet hier "SimpleLink™ Wi-Fi® CC32xx Wireless MCUs" selecteren. 
 Omdat je ook het MSP430 bordje dat je bij EMS10 hebt gebruikt nog wilt gebruiken, moet je ook "MSP430 ultra-low power MCUs" selecteren.
 Klik daarna twee keer op "Next".
 De rest van de installatie wijst zichzelf.
+
+Als je CCS opstart moet je een zogenoemde workspace kiezen. 
+Let er op dat er **geen spaties** in de padnaam van de workspace mogen voorkomen! 
 
 ## SimpleLink CC32XX SDK
 Open Code Composer Studio en kies "View, Resource Explorer". Scrol naar beneden om de SimpleLink CC32XX SDK te vinden. Klik op "Download and install".
