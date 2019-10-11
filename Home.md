@@ -82,8 +82,8 @@ De in de labs gegeven presentaties kun je hier vinden:
 In de eindopdracht worden de [leerdoelen](Opdrachten/Opdrachten_Leerdoelen.pdf) die in de labs zijn behandeld getoetst.
 
 - De eindopdracht voor studiejaar 2019 - 2020: [Eindopdracht_2019.pdf](Opdrachten/Eindopdracht_2019.pdf). Je maakt bij deze opdracht gebruik van:
-  - een MCP7940M Real-Time Clock, zie [http://ww1.microchip.com/downloads/en/devicedoc/20002292b.pdf](http://ww1.microchip.com/downloads/en/devicedoc/20002292b.pdf);
-  - een CFS206 32.768KDZB-UB kristal, zie [https://cfd.citizen.co.jp/english/prod-tech/product/pdf/datasheet_TF/CFS-206_CFS-145_E.pdf](https://cfd.citizen.co.jp/english/prod-tech/product/pdf/datasheet_TF/CFS-206_CFS-145_E.pdf).
+    - een MCP7940M Real-Time Clock, zie [http://ww1.microchip.com/downloads/en/devicedoc/20002292b.pdf](http://ww1.microchip.com/downloads/en/devicedoc/20002292b.pdf);
+    - een CFS206 32.768KDZB-UB kristal, zie [https://cfd.citizen.co.jp/english/prod-tech/product/pdf/datasheet_TF/CFS-206_CFS-145_E.pdf](https://cfd.citizen.co.jp/english/prod-tech/product/pdf/datasheet_TF/CFS-206_CFS-145_E.pdf).
 
 ## Tentamen
 
