@@ -102,6 +102,7 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - [Installatiehandleiding om de benodigde software te installeren op je eigen pc.](installatie_software.md)
 - [Uitwerking van labopdracht 1.1.10.](priemgetallen.md)
 - Extra informatie over het gebruik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
-- Driver lib CC3220: [http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/tidrivers/doxygen/html/index.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/tidrivers/doxygen/html/index.html).
-- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
+- Driver lib CC3220: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_3\_20\_00\_06/docs/tidrivers/doxygen/html/index.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/tidrivers/doxygen/html/index.html).
+- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_3\_20\_00\_06/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
 - Algemene informatie over MQTT: [https://www.hivemq.com/mqtt-essentials/](https://www.hivemq.com/mqtt-essentials/).
+
