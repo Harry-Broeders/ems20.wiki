@@ -32,7 +32,6 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
     - [EMS20_week5_indeling.pdf](Theorie/EMS20_week5_indeling.pdf).
     - [EMS20_week6_indeling.pdf](Theorie/EMS20_week6_indeling.pdf).
     - [EMS20_week7_indeling.pdf](Theorie/EMS20_week7_indeling.pdf).
-    - ... *rest volgt nog* 
 
 ## Labopdrachten per week
 
@@ -59,11 +58,12 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |---|---|---|
 |[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)|Computerarchitectuur.|
 |[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx) |[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|Microprocessorarchitectuur.|
-|[EMS20\_week3\_theorie.pptx](Presentaties/EMS20_week3_theorie.pptx) |[EMS20\_week3\_theorie.pdf](Presentaties/EMS20_week3_theorie.pdf)|Datacommunicatie. SPICE simulatie: [bandbreedte\_vs\_doorvoersnelheid\_spice.asc](Presentaties/bandbreedte_vs_doorvoersnelheid_spice.asc)|
+|[EMS20\_week3\_theorie.pptx](Presentaties/EMS20_week3_theorie.pptx) |[EMS20\_week3\_theorie.pdf](Presentaties/EMS20_week3_theorie.pdf)|Datacommunicatie. SPICE simulatie: [bandbreedte vs doorvoersnelheid](Presentaties/bandbreedte_vs_doorvoersnelheid_spice.asc).|
 |[EMS20\_week4\_theorie.pptx](Presentaties/EMS20_week4_theorie.pptx) |[EMS20\_week4\_theorie.pdf](Presentaties/EMS20_week4_theorie.pdf)|Computernetwerken.|
 |[EMS20\_week5\_theorie.pptx](Presentaties/EMS20_week5_theorie.pptx) |[EMS20\_week5\_theorie.pdf](Presentaties/EMS20_week5_theorie.pdf)|Internet.|
 |[EMS20\_week6\_theorie.pptx](Presentaties/EMS20_week6_theorie.pptx) |[EMS20\_week6\_theorie.pdf](Presentaties/EMS20_week6_theorie.pdf)|Netwerken in productiesystemen.|
-|[EMS20\_week7\_theorie.pptx](Presentaties/EMS20_week7_theorie.pptx) |[EMS20\_week7\_theorie.pdf](Presentaties/EMS20_week7_theorie.pdf)|Security.||... *rest volgt nog* |||
+|[EMS20\_week7\_theorie.pptx](Presentaties/EMS20_week7_theorie.pptx) |[EMS20\_week7\_theorie.pdf](Presentaties/EMS20_week7_theorie.pdf)|Security.|
+|... *rest volgt nog* ...| | |
 
 De in de labs gegeven presentaties kun je hier vinden:
 
