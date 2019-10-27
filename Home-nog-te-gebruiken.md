@@ -13,8 +13,9 @@
 ||||
 ||||
 ||||
-|||[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
+||||
 |||[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|
+|... *rest volgt nog* ... |...|...|
 
 ## Labopdrachten per week
 |Opdrachten|Onderwerp|
