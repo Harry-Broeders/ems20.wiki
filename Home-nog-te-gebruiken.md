@@ -14,7 +14,7 @@
 ||||
 ||||
 ||||
-|||[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|
+||||
 |... *rest volgt nog* ... |...|...|
 
 ## Labopdrachten per week
