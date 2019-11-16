@@ -103,7 +103,19 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - [Installatiehandleiding om de benodigde software te installeren op je eigen pc.](installatie_software.md)
 - [Uitwerking van labopdracht 1.1.10.](priemgetallen.md)
 - Extra informatie over het gebruik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
-- Driver lib CC3220: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_3\_20\_00\_06/docs/tidrivers/doxygen/html/index.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/tidrivers/doxygen/html/index.html).
+- [CC3220S](http://www.ti.com/product/CC3220/technicaldocuments) documentatie:
+    - [CC3220 SimpleLink™ Wi-Fi® Wireless and Internet-of-Things Solution, a Single-Chip Wireless MCU datasheet](http://www.ti.com/lit/ds/symlink/cc3220.pdf)
+    - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Technical Reference Manual](http://www.ti.com/lit/ug/swru465/swru465.pdf)
+    - [SimpleLink MCU SDK User's Guide](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/simplelink_mcu_sdk/Users_Guide.html)
+    - [CC3200 Peripheral Driver Library User's Guide Documentation](http://software-dl.ti.com/ecs/cc31xx/APIs/public/cc32xx_peripherals/latest/html/index.html)
+    - [SimpleLink MCU SDK Driver API Reference](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/tidrivers/doxygen/html/index.html)
+    - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Solution, a Single-Chip Wireless MCU. Getting Started Guide](http://www.ti.com/lit/ug/swru461b/swru461b.pdf)
+    - [CC3x20, CC3x35 Simple Link™ Wi-Fi® and Internet of Things Network Processor Programmer's Guide](http://www.ti.com/lit/ug/swru455h/swru455h.pdf)
+- [CC3220 LAUNCHXL board](http://www.ti.com/tool/CC3220S-LAUNCHXL):
+    - [CC3220 SimpleLink™ Wi-Fi® LaunchPad™ Development Kit Hardware User's Guide](http://www.ti.com/lit/ug/swru463b/swru463b.pdf)
+    - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application Quick Start Guide](http://www.ti.com/lit/ug/swru470/swru470.pdf)
+    - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application User's Guide](http://www.ti.com/lit/ug/swru473a/swru473a.pdf)
+    - [UniFlash CC3x20, CC3x35 SimpleLink™ Wi-Fi® and Internet-on-a chip™ Solution ImageCreator and Programming Tool User's Guide](http://www.ti.com.cn/cn/lit/ug/swru469e/swru469e.pdf)
 - Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_3\_20\_00\_06/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_3_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
 - Algemene informatie over MQTT: [https://www.hivemq.com/mqtt-essentials/](https://www.hivemq.com/mqtt-essentials/).
 
