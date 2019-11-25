@@ -3,8 +3,6 @@
 - Tentamen studiejaar 2018 - 2019: 
 ## Eindopdracht
 
-- De herkansing van de eindopdracht voor studiejaar 2018 - 2019: [Eindopdracht-Herk.pdf](Opdrachten/Eindopdracht-Herk.pdf). 
-
 ## Theorie per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|

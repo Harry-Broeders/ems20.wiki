@@ -86,7 +86,7 @@ In de eindopdracht worden de [leerdoelen](Opdrachten/Opdrachten_Leerdoelen.pdf) 
     - een MCP7940M Real-Time Clock, zie [http://ww1.microchip.com/downloads/en/devicedoc/20002292b.pdf](http://ww1.microchip.com/downloads/en/devicedoc/20002292b.pdf);
     - een CFS206 32.768KDZB-UB kristal, zie [https://cfd.citizen.co.jp/english/prod-tech/product/pdf/datasheet_TF/CFS-206_CFS-145_E.pdf](https://cfd.citizen.co.jp/english/prod-tech/product/pdf/datasheet_TF/CFS-206_CFS-145_E.pdf).
 - Je kunt als basis voor één van de twee programma's, die je voor de eindopdracht moet maken, gebruik maken van het voorbeeldproject van TI genaamd: *mqtt_client_CC3220S_LAUNCHXL_tirtos_ccs*. Dit project is echter niet zo netjes geprogrammeerd. In het volgende zip bestand vind je een versie van dit voorbeeld dat netter geprogrammeerd is: [mqtt_client_CC3220S_LAUNCHXL_tirtos_ccs_simple.zip](Projecten/mqtt_client_CC3220S_LAUNCHXL_tirtos_ccs_simple.zip). Je moet nog wel zelf de depencency naar het project *tirtos_builds_CC3220S_LAUNCHXL_release_ccs* toevoegen. In dit project wordt ervan uitgegaan dat je gebruik maakt van een wifi-hotspot op je telefoon. Uiteraard moeten de naam en het wachtwoord van dit wifi-netwerk nog worden ingevuld in `network_if.h`.  Omdat MQTT gebruikt maakt van TCP/IP communicatie, kun je in dit project ook zonder meer gebruik maken van socket communicatie.
-
+- De herkansing van de eindopdracht voor studiejaar 2019 - 2020: [Eindopdracht-Herk_2019.pdf](Opdrachten/Eindopdracht-Herk_2019.pdf). 
 ## Tentamen
 
 Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* boek gebruikt mocht worden. In studiejaar 2019 - 2020 mag dit wel.
