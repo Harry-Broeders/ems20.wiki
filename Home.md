@@ -12,7 +12,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 ## Theorieopgaven per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
-|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.||Antwoorden\_Week\_1.pdf *... volgt nog ...*|
+|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|Antwoorden\_Week\_1.pdf *... volgt nog ...*|
 |Theorie\_Week\_2.pdf|Microprocessorarchitectuur. *... volgt nog ...*|Antwoorden\_Week\_2.pdf *... volgt nog ...*|
 |Theorie\_Week\_3.pdf|Datacommunicatie. *... volgt nog ...*|Antwoorden\_Week\_3.pdf *... volgt nog ...*|
 |Theorie\_Week\_4.pdf|Computernetwerken. *... volgt nog ...*|Antwoorden\_Week\_4.pdf *... volgt nog ...*|
