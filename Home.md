@@ -13,7 +13,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
 |[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|Antwoorden\_Week\_1.pdf *... volgt nog ...*|
-|Theorie\_Week\_2.pdf|Microprocessorarchitectuur. *... volgt nog ...*|Antwoorden\_Week\_2.pdf *... volgt nog ...*|
+|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf)|Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23.|Antwoorden\_Week\_2.pdf *... volgt nog ...*|
 |Theorie\_Week\_3.pdf|Datacommunicatie. *... volgt nog ...*|Antwoorden\_Week\_3.pdf *... volgt nog ...*|
 |Theorie\_Week\_4.pdf|Computernetwerken. *... volgt nog ...*|Antwoorden\_Week\_4.pdf *... volgt nog ...*|
 |Theorie\_Week\_5.pdf| Internet. *... volgt nog ...*|Antwoorden\_Week\_5.pdf*... volgt nog ...*|
@@ -48,7 +48,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
 |[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx) |[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)|Computerarchitectuur.|
-|EMS20\_week2\_theorie.pptx|EMS20\_week2\_theorie.pdf|Microprocessorarchitectuur. *... volgt nog ...*|
+|[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx) |[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|Microprocessorarchitectuur.|
 |EMS20\_week3\_theorie.pptx|EMS20\_week3\_theorie.pdf|Datacommunicatie. *... volgt nog ...*|
 |EMS20\_week4\_theorie.pptx|EMS20\_week4\_theorie.pdf|Computernetwerken. *... volgt nog ...*|
 |EMS20\_week5\_theorie.pptx|EMS20\_week5\_theorie.pdf|Internet. *... volgt nog ...*|
