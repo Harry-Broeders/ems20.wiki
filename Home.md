@@ -89,6 +89,10 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 
 ## Extra studiemateriaal:
 
+- Het dictaat (nog niet compleet): *De programmeertaal C – een overzicht* vind je hier: [https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home](https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home). De meest relevante paragrafen zijn:
+    - [7.1.4   Functies die meer dan één waarde teruggeven](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#subsection.7.1.4)
+    - [8.2   Structures](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#section.8.2)
+    - [9. Bitn\*\*ken](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#chapter.9) 
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf](https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf). In dit gratis boek kun je gedetailleerde informatie over C vinden.
