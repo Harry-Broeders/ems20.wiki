@@ -22,8 +22,6 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 
 |Opdrachten|Onderwerp|
 |---|---|
-|[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)| GPIO (General Purpose Input Output).|
-|[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)| UART-driver en I2C-driver.|
 |[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
 |[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
 |[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf) of voor thuis [Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)| WiFi (Sockets).|
@@ -48,7 +46,6 @@ De in de labs gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[EMS20\_week3\_lab1_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf)||
 |[EMS20\_week4\_lab1.pptx](Presentaties/EMS20_week4_lab1.pptx)| [EMS20\_week4\_lab1.pdf](Presentaties/EMS20_week4_lab1.pdf)||
 |[EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week4_lab2.pptx)| [EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf)|Voorbeeldprogramma met functiepointer: [functiePointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointer.c). Voorbeeld met functiepointer (verkorte schrijfwijze): [functiePointerAfko.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointerAfko.c). Voorbeeld functiepointer als parameter: [printTabel.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/printTabel.c). Voorbeeld met `void`-pointer: [voidPointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/voidPointer.c). Voorbeeld met pthreads: [thread1.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread1.c). Voorbeeld met pthreads met `void *`-parameter: [thread2.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread2.c). Voorbeeld met mqueue: [thread3.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread3.c). Voorbeeld met mqueue met twee producers: [thread4.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread4.c).|
 |[EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)| [EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf)||

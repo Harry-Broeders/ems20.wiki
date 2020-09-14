@@ -34,8 +34,8 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: Opdrachten\_Leerdo
 |[Opdrachten\_Week\_1\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_1_Lab_2.pdf) |Pointers in C.|
 |[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf) |MSP430 assembler.|
-|Opdrachten\_Week\_3\_Lab\_1.pdf|GPIO (General Purpose Input Output). *... volgt nog ...*|
-|Opdrachten\_Week\_3\_Lab\_2.pdf|UART-driver en I2C-driver. *... volgt nog ...*|
+|[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)| GPIO (General Purpose Input Output) en UART-driver.|
+|[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)| I2C-driver.|
 |Opdrachten\_Week\_4\_Lab\_1.pdf|RTOS. *... volgt nog ...*|
 |Opdrachten\_Week\_4\_Lab\_2.pdf|Pthreads. *... volgt nog ...*|
 |Opdrachten\_Week\_5\_Lab\_1.pdf|WiFi (Sockets). *... volgt nog ...*|
@@ -64,8 +64,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 |[EMS20\_week1\_lab2.pptx](Presentaties/EMS20_week1_lab2.pptx) |[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf)|In de les uitgereikte handout: [EMS20_handout_week1_lab2.pdf](Presentaties/EMS20_handout_week1_lab2.pdf)|
 |[EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx) |[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf)|Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
 |[EMS20\_week2\_lab2.pptx](Presentaties/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf)||
-|EMS20\_week3\_lab1.pptx|EMS20\_week3\_lab1.pdf|*... volgt nog ...*|
-|EMS20\_week3\_lab2.pptx|EMS20\_week3\_lab2.pdf|*... volgt nog ...*|
+|[EMS20\_week3\_lab1_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf)||
 |EMS20\_week4\_lab1.pptx|EMS20\_week4\_lab1.pdf|*... volgt nog ...*|
 |EMS20\_week4\_lab2.pptx|EMS20\_week4\_lab2.pdf|*... volgt nog ...*|
 |EMS20\_week5\_lab1_lab2.pptx|EMS20\_week5\_lab1_lab2.pdf|*... volgt nog ...*|
@@ -89,6 +88,10 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 
 ## Extra studiemateriaal:
 
+- Het dictaat (nog niet compleet): *De programmeertaal C – een overzicht* vind je hier: [https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home](https://bitbucket.org/HR_ELEKTRO/cprog/wiki/Home). De meest relevante paragrafen zijn:
+    - [7.1.4   Functies die meer dan één waarde teruggeven](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#subsection.7.1.4)
+    - [8.2   Structures](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#section.8.2)
+    - [9. Bitn\*\*ken](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#chapter.9) 
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf](https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf). In dit gratis boek kun je gedetailleerde informatie over C vinden.
