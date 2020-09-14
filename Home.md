@@ -13,7 +13,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
 |[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)|
-|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf)|Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23.||Antwoorden\_Week\_2.pdf *... volgt nog ...*|
+|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf)|Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23.|[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|
 | [Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf)| Datacommunicatie. Maak in ieder geval opgave 3.6, 3.12 en 3.13.|Antwoorden\_Week\_3.pdf *... volgt nog ...*|
 |Theorie\_Week\_4.pdf|Computernetwerken. *... volgt nog ...*|Antwoorden\_Week\_4.pdf *... volgt nog ...*|
 |Theorie\_Week\_5.pdf| Internet. *... volgt nog ...*|Antwoorden\_Week\_5.pdf*... volgt nog ...*|
