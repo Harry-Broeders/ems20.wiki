@@ -36,8 +36,8 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: Opdrachten\_Leerdo
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf) |MSP430 assembler.|
 |[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)| GPIO (General Purpose Input Output) en UART-driver.|
 |[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)| I2C-driver.|
-|Opdrachten\_Week\_4\_Lab\_1.pdf|RTOS. *... volgt nog ...*|
-|Opdrachten\_Week\_4\_Lab\_2.pdf|Pthreads. *... volgt nog ...*|
+|[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
+|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
 |Opdrachten\_Week\_5\_Lab\_1.pdf|WiFi (Sockets). *... volgt nog ...*|
 |Opdrachten\_Week\_5\_Lab\_2.pdf|WiFi (IoT). *... volgt nog ...*|
 
