@@ -22,8 +22,6 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 
 |Opdrachten|Onderwerp|
 |---|---|
-|[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
-|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
 |[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf) of voor thuis [Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)| WiFi (Sockets).|
 |[Opdrachten\_Week\_5\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)| WiFi (IoT).|
 
