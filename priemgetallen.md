@@ -1,6 +1,6 @@
-# Opdracht 1.1.10
+# Opdracht 1.1.8
 
-Op deze pagina vind je een mogelijke uitwerking van opdracht 1.1.10 van EMS20.
+Op deze pagina vind je een mogelijke uitwerking van opdracht 1.1.8 van EMS20.
 
 ## Priemgetallen
 
@@ -22,7 +22,7 @@ De procedure kan op enkele manieren versneld worden.
 
 Bron: [Wikipedia](https://nl.wikipedia.org/wiki/Zeef_van_Eratosthenes)
 
-## Opdracht 1.1.10
+## Opdracht 1.1.8
 Schrijf een functie die in een array met *n* booleaanse variabelen voor elke index aangeeft of deze index een priemgetal is. Maak daarbij gebruik van de zeef van Erastothenes (zonder versnellende maatregelen).
 
 * Maak eerst een flowchart.
@@ -30,7 +30,7 @@ Schrijf een functie die in een array met *n* booleaanse variabelen voor elke ind
 * Schrijf ook een programma om de functie te testen.
 * Maak het programma zo snel mogelijk door de hierboven beschreven versnellende maatregelen toe te passen.
 
-## Uitwerking opdracht 1.1.10
+## Uitwerking opdracht 1.1.8
 Een flowchart van het programma `main` waarmee de functie `zeef` getest kan worden is hieronder gegeven.
 
 ![Flowchart van testprogramma voor functie zeef](zeef-Main.svg "Flowchart van testprogramma voor functie zeef")

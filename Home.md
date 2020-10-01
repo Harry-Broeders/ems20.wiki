@@ -96,7 +96,7 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf](https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf). In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Extra informatie over het gebruik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
-- Uitwerking van labopdracht 1.1.9: [priemgetallen.md](priemgetallen.md)
+- Uitwerking van labopdracht 1.1.8: [priemgetallen.md](priemgetallen.md)
 - [CC3220S](https://www.ti.com/product/CC3220S#tech-docs) documentatie:
     - [CC3220 SimpleLink™ Wi-Fi® Wireless and Internet-of-Things Solution, a Single-Chip Wireless MCU datasheet](https://www.ti.com/lit/gpn/cc3220s)
     - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Technical Reference Manual](https://www.ti.com/lit/pdf/swru465)
