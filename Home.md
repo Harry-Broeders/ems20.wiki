@@ -96,7 +96,7 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
 - Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf](https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf). In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Extra informatie over het gebruik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
-- Uitwerking van labopdracht 1.1.10.  *... volgt nog ...*
+- Uitwerking van labopdracht 1.1.9: [priemgetallen.md](priemgetallen.md)
 - [CC3220S](https://www.ti.com/product/CC3220S#tech-docs) documentatie:
     - [CC3220 SimpleLink™ Wi-Fi® Wireless and Internet-of-Things Solution, a Single-Chip Wireless MCU datasheet](https://www.ti.com/lit/gpn/cc3220s)
     - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Technical Reference Manual](https://www.ti.com/lit/pdf/swru465)
@@ -111,5 +111,6 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
     - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application Quick Start Guide](https://www.ti.com/lit/pdf/swru470)
     - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application User's Guide](https://www.ti.com/lit/pdf/swru473)
     - [UniFlash CC3x20, CC3x35 SimpleLink™ Wi-Fi® and Internet-on-a chip™ Solution ImageCreator and Programming Tool User's Guide](https://www.ti.com/lit/pdf/swru469)
+- Documentatie POSIX API: [https://pubs.opengroup.org/onlinepubs/9699919799/](https://pubs.opengroup.org/onlinepubs/9699919799/)
 - Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_4\_20\_00\_07/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_4_20_00_07/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
 - Algemene informatie over MQTT: [https://www.hivemq.com/mqtt-essentials/](https://www.hivemq.com/mqtt-essentials/).
