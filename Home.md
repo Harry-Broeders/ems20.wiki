@@ -26,7 +26,7 @@ Hoe je de bij EMS20 te gebruiken software kunt installeren vind je [hier](instal
 
 ## Labopdrachten per week
 
-Een overzicht van alle leerdoelen per lab kun je hier vinden: Opdrachten\_Leerdoelen.pdf *... volgt nog ...*  
+Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf)  
 
 |Opdrachten|Onderwerp|
 |---|---|
@@ -38,8 +38,8 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: Opdrachten\_Leerdo
 |[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)| I2C-driver.|
 |[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)| RTOS. |
 |[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)| Pthreads.|
-|[Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)|WiFi (Sockets).|
-|[Opdrachten\_Week\_5\_Lab\_2_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_2_Home.pdf)|WiFi (IoT).|
+|[Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)|Wifi (sockets).|
+|[Opdrachten\_Week\_5\_Lab\_2_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_2_Home.pdf)|Wifi (IoT).|
 
 ## Presentaties
 

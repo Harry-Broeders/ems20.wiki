@@ -18,12 +18,10 @@ Elke week moet je samen met een andere student één theorieopgave behandelen in
 
 ## Labopdrachten per week
 
-Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf)  
-
 |Opdrachten|Onderwerp|
 |---|---|
-|[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf) of voor thuis [Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)| WiFi (Sockets).|
-|[Opdrachten\_Week\_5\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)| WiFi (IoT).|
+|[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)| Wifi (sockets).|
+|[Opdrachten\_Week\_5\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)| Wifi (IoT).|
 
 ## Presentaties
 
