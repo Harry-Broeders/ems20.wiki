@@ -72,6 +72,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 ## Eindopdracht
 
 In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
+
 - De eindopdracht voor studiejaar 2020 - 2021: [Eindopdracht_2020.pdf](Opdrachten/Eindopdracht_2020.pdf).
 - De herkansing van de eindopdracht voor studiejaar 2020 - 2021: [Eindopdracht-Herk_2020.pdf](Opdrachten/Eindopdracht-Herk_2020.pdf). Je maakt bij deze opdracht gebruik van een MCP23S08 I/O-expander met SPI-interface, zie: [http://ww1.microchip.com/downloads/en/DeviceDoc/MCP23008-MCP23S08-Data-Sheet-20001919F.pdf](http://ww1.microchip.com/downloads/en/DeviceDoc/MCP23008-MCP23S08-Data-Sheet-20001919F.pdf). Deze chip kun je ophalen bij meneer Versluis tijdens het ANE20 practicum.
 
