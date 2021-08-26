@@ -116,5 +116,5 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
     - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application Quick Start Guide](https://www.ti.com/lit/pdf/swru470)
     - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application User's Guide](https://www.ti.com/lit/pdf/swru473)
 - Documentatie POSIX API: [https://pubs.opengroup.org/onlinepubs/9699919799/](https://pubs.opengroup.org/onlinepubs/9699919799/)
-- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_4\_20\_00\_07/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
+- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_5\_20\_00\_06/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
 - Algemene informatie over MQTT: [https://www.hivemq.com/mqtt-essentials/](https://www.hivemq.com/mqtt-essentials/).
