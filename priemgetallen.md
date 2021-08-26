@@ -42,7 +42,6 @@ De flowchart voor de functie `zeef` is hieronder gegeven.
 Het C-programma dat de bovenstaande flowcharts implementeert en waarbij de versnellende maatregelen zijn doorgevoerd kun je hieronder vinden. De code kun je [hier](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/priemgetallen/progs/zeef.c) downloaden.
 
 ```
-#!C
 #include <stdio.h>
 #include <stdbool.h>
 #include <math.h>
@@ -105,4 +104,4 @@ int main(void)
     printf("\n");
     return 0;
 }
-``` 
+```
