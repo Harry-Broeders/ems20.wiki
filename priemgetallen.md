@@ -33,11 +33,11 @@ Schrijf een functie die in een array met *n* booleaanse variabelen voor elke ind
 ## Uitwerking opdracht 1.1.8
 Een flowchart van het programma `main` waarmee de functie `zeef` getest kan worden is hieronder gegeven.
 
-![Flowchart van testprogramma voor functie zeef](zeef-Main.svg "Flowchart van testprogramma voor functie zeef")
+![Flowchart van testprogramma voor functie zeef](zeef-Main.png "Flowchart van testprogramma voor functie zeef")
 
 De flowchart voor de functie `zeef` is hieronder gegeven.
 
-![Flowchart van functie zeef](zeef-zeef.svg "Flowchart van functie zeef")
+![Flowchart van functie zeef](zeef-zeef.png "Flowchart van functie zeef")
 
 Het C-programma dat de bovenstaande flowcharts implementeert en waarbij de versnellende maatregelen zijn doorgevoerd kun je hieronder vinden. De code kun je [hier](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/priemgetallen/progs/zeef.c) downloaden.
 
