@@ -37,7 +37,7 @@ Een flowchart van het programma `main` waarmee de functie `zeef` getest kan word
 
 De flowchart voor de functie `zeef` is hieronder gegeven.
 
-![Flowchart van functie zeef](zeef-zeef.svg "Flowchart van functie zeef")
+![Flowchart van functie zeef](zeef-zeef.svg "Flowchart van functie zeef" = 10x10)
 
 Het C-programma dat de bovenstaande flowcharts implementeert en waarbij de versnellende maatregelen zijn doorgevoerd kun je hieronder vinden. De code kun je [hier](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/priemgetallen/progs/zeef.c) downloaden.
 
