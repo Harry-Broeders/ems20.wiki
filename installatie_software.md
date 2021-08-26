@@ -7,7 +7,6 @@ De volgende software moet geïnstalleerd worden.
 - Code Composer Studio.
 - SimpleLink CC32XX SDK.
 - Tera Term.
-- UniFlash.
 
 ## Code Composer Studio (CCS)
 Deze *Integrated Development Environment* (IDE) ga je gebruiken om software te ontwikkelen voor de CC3220S en de MSP430.
@@ -47,9 +46,16 @@ Let er op dat er **geen spaties** in de padnaam van de workspace mogen voorkomen
 
 ## SimpleLink CC32XX SDK
 Open Code Composer Studio en kies *View*, *Resource Explorer*.
-Klik op *Software*, *SimpleLink CC32xx SDK - 4.20.00.07* en vervolgens op de drie puntjes boven elkaar en *Install*:
 
-![simpleLink_CC32xx_SDK](simpleLink_CC32xx_SDK.png)
+Als je de onderstaande melding krijgt, klik dan op *Toegang toestaan*.
+
+![driverlib_5_20_step_01](driverlib_5_20_step_01.png)
+
+Klik vervolgens op *Agree and proceed*.
+
+Klik op *Software*, *SimpleLink CC32xx SDK - 5.20.00.06* en vervolgens op de drie puntjes boven elkaar en *Install*:
+
+![driverlib_5_20_step_03](driverlib_5_20_step_03.png)
 
 De verdere installatie wijst zichzelf.
 
@@ -58,7 +64,7 @@ Om programma's die gebruik maken van de driverlib (onderdeel van de SimpleLink S
 
 1. Kies in het menu van CCS voor *Project* en vervolgens voor *Import CCS projects...*.
 
-2. Klik op de "Browse" knop en selecteer het directory waar de laatste versie van de simplelink\_cc32xx\_sdk geïnstalleerd is, onder `C:\ti\simplelink_cc32xx_sdk_4_20_00_07\source\ti\devices\cc32xx`.
+2. Klik op de "Browse" knop en selecteer het directory waar de laatste versie van de simplelink\_cc32xx\_sdk geïnstalleerd is, onder `C:\ti\simplelink_cc32xx_sdk_5_20_00_06\source\ti\devices\cc32xx`.
 
 ![driverlib_101](driverlib_101.png)
 
@@ -77,9 +83,4 @@ Je hebt een terminal-emulatie programma nodig omdat veel van de demoprogramma's 
 We hebben gekozen voor Tera Term omdat dit programma zelf herkent welke (virtuele) seriële poorten beschikbaar zijn.
 In de tutorials van TI wordt dit programma ook gebruikt.
 Je kunt het programma downloaden van [https://osdn.net/projects/ttssh2/releases/](https://osdn.net/projects/ttssh2/releases/).
-De installatie wijst zichzelf.
-
-## UniFlash
-Je gebruikt dit programma om het flash memory op het CC3220S LAUNCHXL board te flashen.
-Je kunt het programma downloaden van [https://www.ti.com/tool/UNIFLASH](https://www.ti.com/tool/UNIFLASH).
 De installatie wijst zichzelf.
