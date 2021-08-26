@@ -88,9 +88,9 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - Hertentamen studiejaar 2019 - 2020: [HT1_2019_ELEEMS20_opgaven.pdf](Tentamens/HT1_2019_ELEEMS20_opgaven.pdf).
 - Uitwerking hertentamen studiejaar 2019 - 2020: [HT1_2019_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2019_ELEEMS20_met_antwoorden.pdf).
 - Tentamen studiejaar 2020 - 2021: [T1_2020_ELEEMS20_opgaven.pdf](Tentamens/T1_2020_ELEEMS20_opgaven.pdf).
-- Uitwerking tentamen studiejaar 2019 - 2020: [T1_2020_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2020_ELEEMS20_met_antwoorden.pdf).
-- Hertentamen studiejaar 2019 - 2020: [HT1_2020_ELEEMS20_opgaven.pdf](Tentamens/HT1_2020_ELEEMS20_opgaven.pdf).
-- Uitwerking hertentamen studiejaar 2019 - 2020: [HT1_2020_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2020_ELEEMS20_met_antwoorden.pdf).
+- Uitwerking tentamen studiejaar 2020 - 2021: [T1_2020_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2020_ELEEMS20_met_antwoorden.pdf).
+- Hertentamen studiejaar 2020 - 2021: [HT1_2020_ELEEMS20_opgaven.pdf](Tentamens/HT1_2020_ELEEMS20_opgaven.pdf).
+- Uitwerking hertentamen studiejaar 2020 - 2021: [HT1_2020_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2020_ELEEMS20_met_antwoorden.pdf).
 
 ## Extra studiemateriaal:
 
