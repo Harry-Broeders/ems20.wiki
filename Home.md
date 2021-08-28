@@ -108,7 +108,7 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
     - [Documentation Overview for SimpleLink™ CC32xx SDK](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/Documentation_Overview.html)
     - [SimpleLink MCU SDK User's Guide](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/simplelink_mcu_sdk/Users_Guide.html)
     - [CC3200 Peripheral Driver Library User's Guide Documentation](http://software-dl.ti.com/ecs/cc31xx/APIs/public/cc32xx_peripherals/latest/html/index.html)
-    - [SimpleLink MCU SDK Driver API Reference](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/tidrivers/doxygen/html/index.html)
+    - [SimpleLink MCU SDK Driver API Reference](http://dev.ti.com/tirex/explore/content/simplelink_cc32xx_sdk_5_20_00_06/docs/drivers/doxygen/html/index.html)
     - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Solution, a Single-Chip Wireless MCU. Getting Started Guide](https://www.ti.com/lit/pdf/swru461)
     - [CC3x20, CC3x35 Simple Link™ Wi-Fi® and Internet of Things Network Processor Programmer's Guide](https://www.ti.com/lit/pdf/swru455)
 - [CC3220 LAUNCHXL board](http://www.ti.com/tool/CC3220S-LAUNCHXL):
