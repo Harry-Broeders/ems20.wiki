@@ -48,7 +48,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
 |[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx)|[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)|Computerarchitectuur.|
-|EMS20\_week2\_theorie.pptx *... volgt nog ...*|EMS20\_week2\_theorie.pdf *... volgt nog ...*|Microprocessorarchitectuur.|
+|[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx)|[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|Microprocessorarchitectuur.|
 |EMS20\_week3\_theorie.pptx *... volgt nog ...*|EMS20\_week3\_theorie.pdf *... volgt nog ...*|Datacommunicatie. SPICE simulatie: [bandbreedte vs doorvoersnelheid](Presentaties/bandbreedte_vs_doorvoersnelheid_spice.asc).|
 |EMS20\_week4\_theorie.pptx *... volgt nog ...*|EMS20\_week4\_theorie.pdf *... volgt nog ...*|Computernetwerken.|
 |EMS20\_week5\_theorie.pptx *... volgt nog ...*|EMS20\_week5\_theorie.pdf *... volgt nog ...*|Internet.|
