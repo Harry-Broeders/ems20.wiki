@@ -19,7 +19,6 @@
 
 |Opdrachten|Onderwerp|
 |---|---|
-|[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|GPIO (General Purpose Input Output) en UART-driver.|
 |[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|I2C-driver.|
 |[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|RTOS. |
 |[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|Pthreads.|

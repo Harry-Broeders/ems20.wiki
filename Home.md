@@ -34,7 +34,7 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 |[Opdrachten\_Week\_1\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|Pointers in C.|
 |[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|MSP430 assembler.|
-|Opdrachten\_Week\_3\_Lab\_1.pdf *... volgt nog ...* |GPIO (General Purpose Input Output) en UART-driver.|
+|[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|GPIO (General Purpose Input Output) en UART-driver.|
 |Opdrachten\_Week\_3\_Lab\_2.pdf *... volgt nog ...* |I2C-driver.|
 |Opdrachten\_Week\_4\_Lab\_1.pdf *... volgt nog ...* |RTOS. |
 |Opdrachten\_Week\_4\_Lab\_2.pdf *... volgt nog ...* |Pthreads.|
