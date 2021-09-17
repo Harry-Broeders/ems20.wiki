@@ -19,8 +19,6 @@
 
 |Opdrachten|Onderwerp|
 |---|---|
-|[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|RTOS. |
-|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|Pthreads.|
 |[Opdrachten\_Week\_5\_Lab\_1_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_1_Home.pdf)|Wifi (sockets).|
 |[Opdrachten\_Week\_5\_Lab\_2_Home.pdf](Opdrachten/Opdrachten_Week_5_Lab_2_Home.pdf)|Wifi (IoT).|
 
