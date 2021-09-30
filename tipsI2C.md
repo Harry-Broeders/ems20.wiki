@@ -10,3 +10,5 @@ Als je deze opdracht lastig vind, dan krijg je hier enkele tips!
 - Om I2C aan de praat te krijgen kun je https://dev.ti.com/tirex/explore/content/simplelink_cc32xx_sdk_5_20_00_06/docs/drivers/doxygen/html/_i2_c_8h.html  nog eens goed bestuderen. Kijk vooral naar: "*Opening the I2C Driver*" en "*Writing two bytes and reading four bytes in a single transaction*".
   In dat laatste stukje zit een fout. Je moet `i2cTransaction->status` vervangen door `i2cTransaction.status`.
   Natuurlijk moet jij het `slaveAddress` nog aanpassen en andere data (en een andere hoeveelheid bytes) versturen, ook moet je een andere hoeveelheid bytes ontvangen. Maar dat staat uitgelegd in de datasheet van de sensor.
+
+- Als je alle code hebt nagekeken. Deze komt overeen met de code besproken in het voorgenoemde punt. Verder zie je geen enkel punt waar de code nog fout kan gaan. Dan kun je proberen het bordje te resetten. Koppel het bordje los van je computer en sluit hem opnieuw aan. Dit reset de I2C-bus. Het probleem zit dan wellicht niet in je code, maar in de hardware van de I2C-bus die is vastgelopen. Het resetten zorgt dat de I2C-bus weer vrijkomt.
