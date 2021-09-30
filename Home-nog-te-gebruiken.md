@@ -31,7 +31,7 @@ De in de labs gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)|[EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf)||
+
 
 ## Eindopdracht
 
