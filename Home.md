@@ -35,9 +35,9 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 |[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|MSP430 assembler.|
 |[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|GPIO (General Purpose Input Output) en UART-driver.|
-|[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|I2C-driver.|
+|[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|I2C-driver. [Tips bij opdracht 3.2.4](tipsI2C.md). ![new](new.gif)|
 |[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|RTOS. |
-|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|Pthreads. [Kennisclips](https://hrelektrotechniek.bitbucket.io/pthread/). ![new.gif](new.gif)|
+|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|Pthreads. [Kennisclips](https://hrelektrotechniek.bitbucket.io/pthread/). ![new](new.gif)|
 |[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|Wifi (sockets).|
 |[Opdrachten\_Week\_5\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|Wifi (IoT).|
 
