@@ -23,7 +23,6 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[EMS20\_week6\_theorie.pptx](Presentaties/EMS20_week6_theorie.pptx)|[EMS20\_week6\_theorie.pdf](Presentaties/EMS20_week6_theorie.pdf)|Netwerken in productiesystemen.|
 |[EMS20\_week7\_theorie.pptx](Presentaties/EMS20_week7_theorie.pptx)|[EMS20\_week7\_theorie.pdf](Presentaties/EMS20_week7_theorie.pdf)|Security.|
 |[EMS20\_week8\_theorie.pptx](Presentaties/EMS20_week8_theorie.pptx)|[EMS20\_week8\_theorie.pdf](Presentaties/EMS20_week8_theorie.pdf)|Terugblik en vooruitkijken.|
 
