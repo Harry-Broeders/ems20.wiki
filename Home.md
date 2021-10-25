@@ -17,7 +17,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 |[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf)|Datacommunicatie. Maak in ieder geval opgave 3.6, 3.12 en 3.13.|[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|
 |[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf)|Computernetwerken. Maak in ieder geval opgave 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|[Antwoorden\_Week\_4.pdf](Theorie/Antwoorden_Week_4.pdf)|
 |[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf)|Internet. Maak in ieder geval opgave 5.4, 5.5, 5.11 en 5.12.|[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|
-|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)|Netwerken in productiesystemen. Maak in ieder geval opgave 6.2, 6.3, 6.10 en 6.12.|Antwoorden\_Week\_6.pdf *... volgt nog ...*|
+|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)|Netwerken in productiesystemen. Maak in ieder geval opgave 6.2, 6.3, 6.10 en 6.12.|[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
 |[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf)|Security. Maak in ieder geval opgave 7.2, 7.5, 7.6, 7.7 en 7.11|Antwoorden\_Week\_7.pdf *... volgt nog ...*|
 
 ## Benodigde software

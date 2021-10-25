@@ -5,7 +5,6 @@
 ## Theorieopgaven per week
 |Vragen|Onderwerp|Antwoorden|
 |---|---|---|
-|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)|Netwerken in productiesystemen. Maak in ieder geval opgave 6.2, 6.3, 6.10 en 6.12.|[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
 |[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf)|Security. Maak in ieder geval opgave 7.2, 7.5, 7.6, 7.7 en 7.11|[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|
 
 ## Benodigde software
