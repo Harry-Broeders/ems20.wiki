@@ -54,7 +54,7 @@ De in de theorielessen gegeven presentaties kun je hier vinden:
 |[EMS20\_week5\_theorie.pptx](Presentaties/EMS20_week5_theorie.pptx)|[EMS20\_week5\_theorie.pdf](Presentaties/EMS20_week5_theorie.pdf)|Internet.|
 |[EMS20\_week6\_theorie.pptx](Presentaties/EMS20_week6_theorie.pptx)|[EMS20\_week6\_theorie.pdf](Presentaties/EMS20_week6_theorie.pdf)|Netwerken in productiesystemen.|
 |[EMS20\_week7\_theorie.pptx](Presentaties/EMS20_week7_theorie.pptx)|[EMS20\_week7\_theorie.pdf](Presentaties/EMS20_week7_theorie.pdf)|Security.|
-|EMS20\_week8\_theorie.pptx *... volgt nog ...*|EMS20\_week8\_theorie.pdf *... volgt nog ...*|Terugblik en vooruitkijken.|
+|[EMS20\_week8\_theorie.pptx](Presentaties/EMS20_week8_theorie.pptx)|[EMS20\_week8\_theorie.pdf](Presentaties/EMS20_week8_theorie.pdf)|Terugblik en vooruitkijken.|
 
 De in de labs gegeven presentaties kun je hier vinden:
 
