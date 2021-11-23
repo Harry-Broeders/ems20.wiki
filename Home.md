@@ -74,7 +74,8 @@ De in de labs gegeven presentaties kun je hier vinden:
 In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
 
 - De eindopdracht voor studiejaar 2021 - 2022: [Eindopdracht_2021.pdf](Opdrachten/Eindopdracht_2021.pdf).
-- De herkansing van de eindopdracht voor studiejaar 2021 - 2022: [Eindopdracht-Herk_2021.pdf](Opdrachten/Eindopdracht-Herk_2021.pdf).
+- De herkansing van de eindopdracht voor studiejaar 2021 - 2022: [Eindopdracht-Herk_2021.pdf](Opdrachten/Eindopdracht-Herk_2021.pdf):
+    - [Acceleratiesensor BMA222E datasheet](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMA222E-DS004.pdf)
 
 ## Tentamen
 
