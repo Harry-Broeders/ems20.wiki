@@ -30,7 +30,7 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 
 |Opdrachten|Onderwerp|
 |---|---|
-|[Opdrachten\_Week\_1\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|C programmeren op de CC3230S LaunchPad.|
+|[Opdrachten\_Week\_1\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|C programmeren op de CC3220S LaunchPad.|
 |[Opdrachten\_Week\_1\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|Pointers in C.|
 |[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
 |[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|MSP430 assembler.|
