@@ -58,6 +58,7 @@ Klik op *Software*, *SimpleLink CC32xx SDK - 6.10.00.05* en vervolgens op de dri
 ![driverlib_5_20_step_03](driverlib_6_10_step_03.png)
 
 Kies naast de nieuwste SDK ook versie 5.30.00.08 zodat deze zichtbaar wordt in het lijstje. Druk op Apply:
+
 ![driverlib_5_20_step_03](driverlib_6_10_step_03b.png)
 
 Installeer nu SDK versie 5.30 via de drie puntjes en *Install*. De installatie wijst vanzelf.
