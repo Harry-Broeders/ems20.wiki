@@ -53,11 +53,14 @@ Als je de onderstaande melding krijgt, klik dan op *Toegang toestaan*.
 
 Klik vervolgens op *Agree and proceed*.
 
-Klik op *Software*, *SimpleLink CC32xx SDK - 5.20.00.06* en vervolgens op de drie puntjes boven elkaar en *Install*:
+Klik op *Software*, *SimpleLink CC32xx SDK - 6.10.00.05* en vervolgens op de drie puntjes boven elkaar en *Manage Versions*:
 
-![driverlib_5_20_step_03](driverlib_5_20_step_03.png)
+![driverlib_5_20_step_03](driverlib_6_10_step_03.png)
 
-De verdere installatie wijst zichzelf.
+Kies naast de nieuwste SDK ook versie 5.30.00.08 zodat deze zichtbaar wordt in het lijstje. Druk op Apply:
+![driverlib_5_20_step_03](driverlib_6_10_step_03b.png)
+
+Installeer nu SDK versie 5.30 via de drie puntjes en *Install*. De installatie wijst vanzelf.
 
 ## Compileer de driverlib
 Om programma's die gebruik maken van de driverlib (onderdeel van de SimpleLink SDK) stap voor stap te kunnen debuggen, moet de driverlib opnieuw gecompileerd worden.
