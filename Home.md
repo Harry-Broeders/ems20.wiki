@@ -15,18 +15,18 @@ Hoe je de bij EMS20 te gebruiken software kunt installeren vind je [hier](instal
 # Planning
 Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf)  
 
-|Week|Lab Opgaven|Lab Presentaties|Theorie presentaties|Theorie Opgaven *|antwoorden|
-|---|---|---|---|---|---|
-|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|Antwoorden volgen.|
-||[2 - Pointers in C](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf)|-|-|-|
-|2|[1 - Structs en enums](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf)|[Microprocessorarchitectuur](Presentaties/EMS20_week2_theorie.pdf)|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23 |Antwoorden volgen.|
-||[2 - MSP430 assembler](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf)|-|-|-|
-|3|[1 - GPIO en UART driver](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|[EMS20\_week3\_lab1.pdf](Presentaties/EMS20_week3_lab1.pdf)|[Datacommunicatie](Presentaties/EMS20_week3_theorie.pdf)|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf) 3.6, 3.12 en 3.13 |Antwoorden volgen.|
-||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab2.pdf)|-|-|-|
-|4|Volgt|||||
-|5||||||
-|6||||||
-|7||||||
+|Week|Lab Opgaven|Lab Presentaties|Theorie presentaties|Theorie Opgaven *|antwoorden| Filmpjes|
+|---|---|---|---|---|---|---|
+|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|Antwoorden volgen.| - |
+||[2 - Pointers in C](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf)|-|-|-| [pointers (0:21)](videos/CodeFromString.mp4)|
+|2|[1 - Structs en enums](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf)|[Microprocessorarchitectuur](Presentaties/EMS20_week2_theorie.pdf)|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23 |Antwoorden volgen.|-|
+||[2 - MSP430 assembler](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf)|-|-|-|-|
+|3|[1 - GPIO en UART driver](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|[EMS20\_week3\_lab1.pdf](Presentaties/EMS20_week3_lab1.pdf)|[Datacommunicatie](Presentaties/EMS20_week3_theorie.pdf)|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf) 3.6, 3.12 en 3.13 |Antwoorden volgen.|-|
+||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab2.pdf)|-|-|-|-|
+|4|Volgt||||||
+|5|||||||
+|6|||||||
+|7|||||||
 
 *Dit zijn belangrijke opgaven om te zien of je de stof begrijpt, overige opgaven kun je natuurlijk ook mee oefenen.
 ## Eindopdracht
