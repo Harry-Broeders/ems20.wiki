@@ -15,7 +15,7 @@ Hoe je de bij EMS20 te gebruiken software kunt installeren vind je [hier](instal
 # Planning
 Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf)  
 
-|Week|Lab presentatie|Lab opgaven |Theorie presentatie|Theorie Opgaven *|antwoorden|
+|Week|Lab Opgaven|Lab Presentaties|Theorie presentaties|Theorie Opgaven *|antwoorden|
 |---|---|---|---|---|---|
 |1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|Antwoorden volgen.|
 ||[2 - Pointers in C](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf)|-|-|-|
