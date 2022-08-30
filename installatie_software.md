@@ -53,22 +53,24 @@ Als je de onderstaande melding krijgt, klik dan op *Toegang toestaan*.
 
 Klik vervolgens op *Agree and proceed*.
 
-Klik op *Software*, *SimpleLink CC32xx SDK - 6.10.00.05* en vervolgens op de drie puntjes boven elkaar en *Manage Versions*:
+Klik op *Software*, *"SimpleLink CC32xx SDK - versienummer"* en vervolgens op de drie puntjes boven elkaar en *Manage Versions*:
 
 ![driverlib_5_20_step_03](driverlib_6_10_step_03.png)
 
-Kies naast de nieuwste SDK ook versie 5.30.00.08 zodat deze zichtbaar wordt in het lijstje. Druk op Apply:
+Kies naast de nieuwste SDK ook versie 5.20.00.06 zodat deze zichtbaar wordt in het lijstje. Druk op Apply:
 
-![driverlib_5_20_step_03](driverlib_6_10_step_03b.png)
+![driverlib_5_20_step_03b](driverlib_6_10_step_03b.png)
 
-Installeer nu SDK versie 5.30 via de drie puntjes en *Install*. De installatie wijst vanzelf.
+Installeer nu SDK versie 5.20 via de drie puntjes en *Install*. De installatie wijst vanzelf.
+
+![driverlib_5_20_step_03c](driverlib_6_10_step_03c.png)
 
 ## Compileer de driverlib
 Om programma's die gebruik maken van de driverlib (onderdeel van de SimpleLink SDK) stap voor stap te kunnen debuggen, moet de driverlib opnieuw gecompileerd worden.
 
 1. Kies in het menu van CCS voor *Project* en vervolgens voor *Import CCS projects...*.
 
-2. Klik op de "Browse" knop en selecteer het directory waar de laatste versie van de simplelink\_cc32xx\_sdk geïnstalleerd is, onder `C:\ti\simplelink_cc32xx_sdk_5_20_00_06\source\ti\devices\cc32xx`.
+2. Klik op de "Browse" knop en selecteer het directory waar de laatste versie van de simplelink\_cc32xx\_sdk geïnstalleerd is, onder `C:\ti\simplelink_cc32xx_sdk_5_30_00_08\source\ti\devices\cc32xx`.
 
 ![driverlib_101](driverlib_101.png)
 
