@@ -24,7 +24,7 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 |3|[1 - GPIO en UART driver](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|[EMS20\_week3\_lab1.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab1.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week3_theorie.pdf)|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf) 3.2, 3.5, 3.14, 3.16 |[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|-|
 ||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|-|-|-|-|
 |4|[1 - RTOS/Pthread](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|[EMS20\_week4\_lab1.pdf](Presentaties/EMS20_week4_lab1.pdf) / [EMS20\_week4\_lab1.pptx](Presentaties/EMS20_week4_lab1.pptx)|[Datacommunicatie](Presentaties/EMS20_week4_theorie.pdf)|[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf) 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|Antwoorden volgen.|-|
-||[2 - Message Queue](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|[EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf) / [EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week3_lab2.pptx)|-|-|-|-|
+||[2 - Message Queue](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|[EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf) / [EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week4_lab2.pptx)|-|-|-|-|
 |5||||||||
 |6||||||||
 |7||||||||
