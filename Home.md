@@ -25,8 +25,8 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 ||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|-|-|-|-|
 |4|[1 - RTOS/Pthread](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|[EMS20\_week4\_lab1.pdf](Presentaties/EMS20_week4_lab1.pdf) / [EMS20\_week4\_lab1.pptx](Presentaties/EMS20_week4_lab1.pptx)|[Datacommunicatie](Presentaties/EMS20_week4_theorie.pdf)|[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf) 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|Antwoorden volgen.|-|
 ||[2 - Message Queue](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|[EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf) / [EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week4_lab2.pptx)|-|-|-|-|
-|5|[1 - Wifi (sockets)](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|[EMS20\_week5\_lab1.pdf](Presentaties/EMS20_week5_lab1.pdf) / [EMS20\_week5\_lab1.pptx](Presentaties/EMS20_week5_lab1.pptx)|[Computernetwerken & Internet](Presentaties/EMS20_week5_theorie.pdf)|[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) 5.4, 5.10, 5.11, 5.12, 5.13, 5.14, 5.18, 5.19 en 5.23.|Antwoorden volgen.|-|
-||[2 - Wifi (IoT)](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|[EMS20\_week5\_lab2.pdf](Presentaties/EMS20_week5_lab2.pdf) / [EMS20\_week5\_lab2.pptx] (Presentaties/EMS20_week5_lab2.pptx)|-|-|-|-|
+|5|[1 - Wifi (sockets)](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|[EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf) / [EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)|[Computernetwerken & Internet](Presentaties/EMS20_week5_theorie.pdf)|[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) 5.4, 5.10, 5.11, 5.12, 5.13, 5.14, 5.18, 5.19 en 5.23.|Antwoorden volgen.|-|
+||[2 - Wifi (IoT)](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|-|-|-|-|-|
 |6||||||||
 |7||||||||
 
