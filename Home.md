@@ -17,14 +17,16 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 
 |Week|Lab Opgaven|Lab Presentaties|Theorie presentaties|Theorie Opgaven *|antwoorden| Filmpjes|
 |---|---|---|---|---|---|---|
-|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf) / [EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|Antwoorden volgen.| - |
+|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf) / [EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)| - |
 ||[2 - Pointers in C](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf) / [EMS20\_week1\_lab2.pptx](Presentaties/EMS20_week1_lab2.pptx)|-|-|-| [Pointers (0:21)](videos/CodeFromString.mp4)|
-|2|[1 - Structs en enums](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf) / [EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week2_theorie.pdf)|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23 |Antwoorden volgen.|-|
+|2|[1 - Structs en enums](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf) / [EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week2_theorie.pdf)|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) 2.1, 2.2, 2.3, 2.5 |[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|-|
 ||[2 - MSP430 assembler](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf) / [EMS20\_week2\_lab2.pptx](Presentaties/EMS20_week2_lab2.pptx)|-|-|-|-|
-|3|[1 - GPIO en UART driver](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|[EMS20\_week3\_lab1.pdf](Presentaties/EMS20_week3_lab1.pdf) / [EMS20\_week3\_lab1.pptx](Presentaties/EMS20_week3_lab1.pptx)|[Datacommunicatie](Presentaties/EMS20_week3_theorie.pdf)|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf) 3.6, 3.12 en 3.13 |Antwoorden volgen.|-|
-||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab2.pdf) / [EMS20\_week3\_lab2.pptx](Presentaties/EMS20_week3_lab2.pptx)|-|-|-|-|
-|4|Volgt|||||||
-|5||||||||
+|3|[1 - GPIO en UART driver](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|[EMS20\_week3\_lab1.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab1.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week3_theorie.pdf)|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf) 3.2, 3.5, 3.14, 3.16 |[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|-|
+||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|-|-|-|-|
+|4|[1 - RTOS/Pthread](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|[EMS20\_week4\_lab1.pdf](Presentaties/EMS20_week4_lab1.pdf) / [EMS20\_week4\_lab1.pptx](Presentaties/EMS20_week4_lab1.pptx)|[Datacommunicatie](Presentaties/EMS20_week4_theorie.pdf)|[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf) 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|[Antwoorden\_Week\_4.pdf](Theorie/Antwoorden_Week_4.pdf)|-|
+||[2 - Message Queue](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|[EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf) / [EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week4_lab2.pptx)|-|-|-|-|
+|5|[1 - Wifi (sockets)](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|[EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf) / [EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)|[Computernetwerken & Internet](Presentaties/EMS20_week5_theorie.pdf)|[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) 5.4, 5.10, 5.11, 5.12, 5.13, 5.14, 5.18, 5.19 en 5.23.|Antwoorden volgen.|-|
+||[2 - Wifi (IoT)](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|-|-|-|-|-|
 |6||||||||
 |7||||||||
 
