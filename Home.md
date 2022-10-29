@@ -28,7 +28,7 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 |5|[1 - Wifi (sockets)](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|[EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf) / [EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)|[Computernetwerken & Internet](Presentaties/EMS20_week5_theorie.pdf)|[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) 5.4, 5.10, 5.11, 5.12, 5.13, 5.14, 5.18, 5.19 en 5.23.|[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|-|
 ||[2 - Wifi (IoT)](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|-|-|-|-|-|
 |6|-|-|[Netwerken in productiesystemen](Presentaties/EMS20_week6_theorie.pdf)|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf) 6.2, 6.3, 6.10, 6.12.|[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|-|
-|7|-|-|[Security](Presentaties/EMS20_week7_theorie.pdf)|[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf) 7.2, 7.5, 7.6, 7.7, 7.11.|Antwoorden volgen|-|
+|7|-|-|[Security](Presentaties/EMS20_week7_theorie.pdf)|[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf) 7.2, 7.5, 7.6, 7.7, 7.11.|[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|-|
 
 *Dit zijn belangrijke opgaven om te zien of je de stof begrijpt, overige opgaven kun je natuurlijk ook mee oefenen.
 ## Eindopdracht
