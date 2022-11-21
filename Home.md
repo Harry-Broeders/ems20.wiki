@@ -36,6 +36,7 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
 
 - De eindopdracht voor studiejaar 2022 - 2023: [Eindopdracht_2022.pdf](Opdrachten/Eindopdracht_2022.pdf).
+- De herkansing van de eindopdracht voor studiejaar 2022 - 2023: [Eindopdracht-Herk_2022.pdf](Opdrachten/Eindopdracht-Herk_2022.pdf).
 
 ## Tentamen
 Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* boek gebruikt mocht worden. Vanaf studiejaar 2019 - 2020 mag dit wel.
