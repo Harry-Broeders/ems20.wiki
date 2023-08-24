@@ -9,76 +9,36 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Cursushandleiding\_EMS20.pdf](Cursushandleiding/Cursushandleiding_EMS20.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_EMS20\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS20_ebook.pdf) om online te bekijken.
 
-## Theorieopgaven per week
-|Vragen|Onderwerp|Antwoorden|
-|---|---|---|
-|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf)|Computerarchitectuur. Maak in ieder geval opgave 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)|
-|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf)|Microprocessorarchitectuur. Maak in ieder geval opgave 2.1 A t/m D, I en J, 2.2, 2.3 A en B, 2.5, 2.7, 2.9, 2.12, 2.21 en 2.23.|[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|
-|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf)|Datacommunicatie. Maak in ieder geval opgave 3.6, 3.12 en 3.13.|[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|
-|[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf)|Computernetwerken. Maak in ieder geval opgave 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|[Antwoorden\_Week\_4.pdf](Theorie/Antwoorden_Week_4.pdf)|
-|[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf)|Internet. Maak in ieder geval opgave 5.4, 5.5, 5.11 en 5.12.|[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|
-|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf)|Netwerken in productiesystemen. Maak in ieder geval opgave 6.2, 6.3, 6.10 en 6.12.|[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|
-|[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf)|Security. Maak in ieder geval opgave 7.2, 7.5, 7.6, 7.7 en 7.11|[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|
-
-## Benodigde software
-
+# Software
 Hoe je de bij EMS20 te gebruiken software kunt installeren vind je [hier](installatie_software.md).
 
-## Labopdrachten per week
-
+# Planning
 Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf)  
 
-|Opdrachten|Onderwerp|
-|---|---|
-|[Opdrachten\_Week\_1\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|C programmeren op de CC3220S LaunchPad.|
-|[Opdrachten\_Week\_1\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|Pointers in C.|
-|[Opdrachten\_Week\_2\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|Structs en enums in C.|
-|[Opdrachten\_Week\_2\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|MSP430 assembler.|
-|[Opdrachten\_Week\_3\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|GPIO (General Purpose Input Output) en UART-driver.|
-|[Opdrachten\_Week\_3\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|I2C-driver. [Tips bij opdracht 3.2.4](tipsI2C.md). ![new](new.gif)|
-|[Opdrachten\_Week\_4\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|RTOS. |
-|[Opdrachten\_Week\_4\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|Pthreads. [Kennisclips](https://hrelektrotechniek.bitbucket.io/pthread_intro/). ![new](new.gif)|
-|[Opdrachten\_Week\_5\_Lab\_1.pdf](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|Wifi (sockets).|
-|[Opdrachten\_Week\_5\_Lab\_2.pdf](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|Wifi (IoT).|
+|Week|Lab Opgaven|Lab Presentaties|Theorie presentaties|Theorie Opgaven *|antwoorden| Filmpjes|
+|---|---|---|---|---|---|---|
+|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf) / [EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)| - |
+||[2 - Pointers in C](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf) / [EMS20\_week1\_lab2.pptx](Presentaties/EMS20_week1_lab2.pptx)|-|-|-| [Pointers (0:21)](videos/CodeFromString.mp4)|
+|2|[1 - Structs en enums](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf) / [EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week2_theorie.pdf)|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) 2.1, 2.2, 2.3, 2.5.|[Antwoorden\_Week\_2.pdf](Theorie/Antwoorden_Week_2.pdf)|-|
+||[2 - MSP430 assembler](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf) / [EMS20\_week2\_lab2.pptx](Presentaties/EMS20_week2_lab2.pptx)|-|-|-|-|
+|3|[1 - GPIO en UART driver](Opdrachten/Opdrachten_Week_3_Lab_1.pdf)|[EMS20\_week3\_lab1.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab1.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week3_theorie.pdf)|[Theorie\_Week\_3.pdf](Theorie/Theorie_Week_3.pdf) 3.2, 3.5, 3.14, 3.16.|[Antwoorden\_Week\_3.pdf](Theorie/Antwoorden_Week_3.pdf)|-|
+||[2 - I2C driver](Opdrachten/Opdrachten_Week_3_Lab_2.pdf)|[EMS20\_week3\_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf) / [EMS20\_week3\_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)|-|-|-|-|
+|4|[1 - RTOS/Pthread](Opdrachten/Opdrachten_Week_4_Lab_1.pdf)|[EMS20\_week4\_lab1.pdf](Presentaties/EMS20_week4_lab1.pdf) / [EMS20\_week4\_lab1.pptx](Presentaties/EMS20_week4_lab1.pptx)|[Datacommunicatie](Presentaties/EMS20_week4_theorie.pdf)|[Theorie\_Week\_4.pdf](Theorie/Theorie_Week_4.pdf) 4.4, 4.10, 4.12, 4.13, 4.14, 4.15, 4.16 en 4.17.|[Antwoorden\_Week\_4.pdf](Theorie/Antwoorden_Week_4.pdf)|-|
+||[2 - Message Queue](Opdrachten/Opdrachten_Week_4_Lab_2.pdf)|[EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf) / [EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week4_lab2.pptx)|-|-|-|-|
+|5|[1 - Wifi (sockets)](Opdrachten/Opdrachten_Week_5_Lab_1.pdf)|[EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf) / [EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)|[Computernetwerken & Internet](Presentaties/EMS20_week5_theorie.pdf)|[Theorie\_Week\_5.pdf](Theorie/Theorie_Week_5.pdf) 5.4, 5.10, 5.11, 5.12, 5.13, 5.14, 5.18, 5.19 en 5.23.|[Antwoorden\_Week\_5.pdf](Theorie/Antwoorden_Week_5.pdf)|-|
+||[2 - Wifi (IoT)](Opdrachten/Opdrachten_Week_5_Lab_2.pdf)|-|-|-|-|-|
+|6|-|-|[Netwerken in productiesystemen](Presentaties/EMS20_week6_theorie.pdf)|[Theorie\_Week\_6.pdf](Theorie/Theorie_Week_6.pdf) 6.2, 6.3, 6.10, 6.12.|[Antwoorden\_Week\_6.pdf](Theorie/Antwoorden_Week_6.pdf)|-|
+|7|-|-|[Security](Presentaties/EMS20_week7_theorie.pdf)|[Theorie\_Week\_7.pdf](Theorie/Theorie_Week_7.pdf) 7.2, 7.5, 7.6, 7.7, 7.11.|[Antwoorden\_Week\_7.pdf](Theorie/Antwoorden_Week_7.pdf)|-|
 
-## Presentaties
-
-De in de theorielessen gegeven presentaties kun je hier vinden:
-
-|Powerpoint|PDF|Opmerking|
-|---|---|---|
-|[EMS20\_week1\_theorie.pptx](Presentaties/EMS20_week1_theorie.pptx)|[EMS20\_week1\_theorie.pdf](Presentaties/EMS20_week1_theorie.pdf)|Computerarchitectuur.|
-|[EMS20\_week2\_theorie.pptx](Presentaties/EMS20_week2_theorie.pptx)|[EMS20\_week2\_theorie.pdf](Presentaties/EMS20_week2_theorie.pdf)|Microprocessorarchitectuur.|
-|[EMS20\_week3\_theorie.pptx](Presentaties/EMS20_week3_theorie.pptx)|[EMS20\_week3\_theorie.pdf](Presentaties/EMS20_week3_theorie.pdf)|Datacommunicatie. SPICE simulatie: [bandbreedte vs doorvoersnelheid](Presentaties/bandbreedte_vs_doorvoersnelheid_spice.asc).|
-|[EMS20\_week4\_theorie.pptx](Presentaties/EMS20_week4_theorie.pptx)|[EMS20\_week4\_theorie.pdf](Presentaties/EMS20_week4_theorie.pdf)|Computernetwerken.|
-|[EMS20\_week5\_theorie.pptx](Presentaties/EMS20_week5_theorie.pptx)|[EMS20\_week5\_theorie.pdf](Presentaties/EMS20_week5_theorie.pdf)|Internet.|
-|[EMS20\_week6\_theorie.pptx](Presentaties/EMS20_week6_theorie.pptx)|[EMS20\_week6\_theorie.pdf](Presentaties/EMS20_week6_theorie.pdf)|Netwerken in productiesystemen.|
-|[EMS20\_week7\_theorie.pptx](Presentaties/EMS20_week7_theorie.pptx)|[EMS20\_week7\_theorie.pdf](Presentaties/EMS20_week7_theorie.pdf)|Security.|
-|[EMS20\_week8\_theorie.pptx](Presentaties/EMS20_week8_theorie.pptx)|[EMS20\_week8\_theorie.pdf](Presentaties/EMS20_week8_theorie.pdf)|Terugblik en vooruitkijken.|
-
-De in de labs gegeven presentaties kun je hier vinden:
-
-|Powerpoint|PDF|Opmerking|
-|---|---|---|
-|[EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf)||
-|[EMS20\_week1\_lab2.pptx](Presentaties/EMS20_week1_lab2.pptx)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf)|In de les uitgereikte handout: [EMS20_handout_week1_lab2.pdf](Presentaties/EMS20_handout_week1_lab2.pdf)|
-|[EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf)|Voorbeeldprogramma met `struct`s: [printWinnaars.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/printWinnaars.c). Voorbeeldprogramma om `enum` element om te zetten naar een string: [enum2string.c](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/Voorbeelden/enum2string.c).|
-|[EMS20\_week2\_lab2.pptx](Presentaties/EMS20_week2_lab2.pptx) |[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf)||
-|[EMS20\_week3\_lab1_lab2.pptx](Presentaties/EMS20_week3_lab1_lab2.pptx)| [EMS20\_week3\_lab1_lab2.pdf](Presentaties/EMS20_week3_lab1_lab2.pdf)||
-|[EMS20\_week4\_lab1.pptx](Presentaties/EMS20_week4_lab1.pptx)|[EMS20\_week4\_lab1.pdf](Presentaties/EMS20_week4_lab1.pdf)||
-|[EMS20\_week4\_lab2.pptx](Presentaties/EMS20_week4_lab2.pptx)|[EMS20\_week4\_lab2.pdf](Presentaties/EMS20_week4_lab2.pdf)|Voorbeeldprogramma met functiepointer: [functiePointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointer.c). Voorbeeld met functiepointer (verkorte schrijfwijze): [functiePointerAfko.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/functiePointerAfko.c). Voorbeeld functiepointer als parameter: [printTabel.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/printTabel.c). Voorbeeld met `void`-pointer: [voidPointer.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/voidPointer.c). Voorbeeld met pthreads: [thread1.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread1.c). Voorbeeld met pthreads met `void *`-parameter: [thread2.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread2.c). Voorbeeld met mqueue: [thread3.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread3.c). Voorbeeld met mqueue met twee producers: [thread4.c](https://bitbucket.org/HR_ELEKTRO/ems20/src/master/Voorbeelden/thread4.c).|
-|[EMS20\_week5\_lab1_lab2.pptx](Presentaties/EMS20_week5_lab1_lab2.pptx)|[EMS20\_week5\_lab1_lab2.pdf](Presentaties/EMS20_week5_lab1_lab2.pdf)||
-
+*Dit zijn belangrijke opgaven om te zien of je de stof begrijpt, overige opgaven kun je natuurlijk ook mee oefenen.
 ## Eindopdracht
 
 In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
 
-- De eindopdracht voor studiejaar 2021 - 2022: [Eindopdracht_2021.pdf](Opdrachten/Eindopdracht_2021.pdf).
-- De herkansing van de eindopdracht voor studiejaar 2021 - 2022: [Eindopdracht-Herk_2021.pdf](Opdrachten/Eindopdracht-Herk_2021.pdf):
-    - [Acceleratiesensor BMA222E datasheet](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMA222E-DS004.pdf)
+- De eindopdracht voor studiejaar 2022 - 2023: [Eindopdracht_2022.pdf](Opdrachten/Eindopdracht_2022.pdf).
+- De herkansing van de eindopdracht voor studiejaar 2022 - 2023: [Eindopdracht-Herk_2022.pdf](Opdrachten/Eindopdracht-Herk_2022.pdf).
 
 ## Tentamen
-
 Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* boek gebruikt mocht worden. Vanaf studiejaar 2019 - 2020 mag dit wel.
 
 - Tentamen studiejaar 2018 - 2019: [T1_2018_ELEEMS20_opgaven.pdf](Tentamens/T1_2018_ELEEMS20_opgaven.pdf).
@@ -95,6 +55,8 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - Uitwerking hertentamen studiejaar 2020 - 2021: [HT1_2020_ELEEMS20_met_antwoorden.pdf](Tentamens/HT1_2020_ELEEMS20_met_antwoorden.pdf).
 - Tentamen studiejaar 2021 - 2022: [T1_2021_ELEEMS20_opgaven.pdf](Tentamens/T1_2021_ELEEMS20_opgaven.pdf).
 - Uitwerking tentamen studiejaar 2021 - 2022: [T1_2021_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2021_ELEEMS20_met_antwoorden.pdf).
+- Tentamen studiejaar 2022 - 2023: [T1_2022_ELEEMS20_opgaven.pdf](Tentamens/T1_2022_ELEEMS20_opgaven.pdf).
+- Uitwerking tentamen studiejaar 2022 - 2023: [T1_2022_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2022_ELEEMS20_met_antwoorden.pdf).
 
 ## Extra studiemateriaal:
 

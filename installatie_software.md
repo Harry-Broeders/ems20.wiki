@@ -53,7 +53,7 @@ Als je de onderstaande melding krijgt, klik dan op *Toegang toestaan*.
 
 Klik vervolgens op *Agree and proceed*.
 
-Klik op *Software*, *"SimpleLink CC32xx SDK - versienummer"* en vervolgens op de drie puntjes boven elkaar en *Manage Versions*:
+Klik op *Wireless connectivity*, *Embedded Software*, *"SimpleLink CC32xx SDK - versienummer"* en vervolgens op de drie puntjes boven elkaar en *Manage Versions*:
 
 ![driverlib_5_20_step_03](driverlib_6_10_step_03.png)
 
