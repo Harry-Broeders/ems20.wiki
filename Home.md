@@ -17,7 +17,7 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 
 |Week|Lab Opgaven|Lab Presentaties|Theorie presentaties|Theorie Opgaven *|antwoorden| Filmpjes|
 |---|---|---|---|---|---|---|
-|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf) / [EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|-|-|
+|1|[1 - de CC3220S LaunchPad](Opdrachten/Opdrachten_Week_1_Lab_1.pdf)|[EMS20\_week1\_lab1.pdf](Presentaties/EMS20_week1_lab1.pdf) / [EMS20\_week1\_lab1.pptx](Presentaties/EMS20_week1_lab1.pptx)|[Computerarchitectuur](Presentaties/EMS20_week1_theorie.pdf)|[Theorie\_Week\_1.pdf](Theorie/Theorie_Week_1.pdf) 1.2, 1.4, 1.5, 1.6, 1.8 en 1.9.|[Antwoorden\_Week\_1.pdf](Theorie/Antwoorden_Week_1.pdf)| - |
 ||[2 - Pointers in C](Opdrachten/Opdrachten_Week_1_Lab_2.pdf)|[EMS20\_week1\_lab2.pdf](Presentaties/EMS20_week1_lab2.pdf) / [EMS20\_week1\_lab2.pptx](Presentaties/EMS20_week1_lab2.pptx)|-|-|-| [Pointers (0:21)](videos/CodeFromString.mp4)|
 |2|[1 - Structs en enums](Opdrachten/Opdrachten_Week_2_Lab_1.pdf)|[EMS20\_week2\_lab1.pdf](Presentaties/EMS20_week2_lab1.pdf) / [EMS20\_week2\_lab1.pptx](Presentaties/EMS20_week2_lab1.pptx)|[Microprocessorarchitectuur](Presentaties/EMS20_week2_theorie.pdf)|[Theorie\_Week\_2.pdf](Theorie/Theorie_Week_2.pdf) 2.1, 2.2, 2.3, 2.5.|-|-|
 ||[2 - MSP430 assembler](Opdrachten/Opdrachten_Week_2_Lab_2.pdf)|[EMS20\_week2\_lab2.pdf](Presentaties/EMS20_week2_lab2.pdf) / [EMS20\_week2\_lab2.pptx](Presentaties/EMS20_week2_lab2.pptx)|-|-|-|-|
