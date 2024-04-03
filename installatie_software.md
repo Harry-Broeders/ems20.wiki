@@ -4,8 +4,8 @@ Op deze pagina vind je een beknopte handleiding om de voor EMS20 benodigde softw
 
 De volgende software moet geïnstalleerd worden.
 
-- Code Composer Studio.
-- SimpleLink CC32XX SDK.
+- Code Composer Studio versie 12.4.
+- SimpleLink CC32XX SDK versies 6.10 en 5.30.
 - Tera Term.
 
 ## Code Composer Studio (CCS)
@@ -13,7 +13,7 @@ Deze *Integrated Development Environment* (IDE) ga je gebruiken om software te o
 Je kunt deze IDE gebruiken onder Windows, Linux en macOS.
 Deze handleiding beschrijft hoe je CCS installeert op Windows.
 
-1. Download de laatste versie van CCS van [https://software-dl.ti.com/ccs/esd/documents/ccs_downloads.html](https://software-dl.ti.com/ccs/esd/documents/ccs_downloads.html).
+1. Download de versie 12.4 van CCS van [https://www.ti.com/tool/download/CCSTUDIO/12.4.0](https://www.ti.com/tool/download/CCSTUDIO/12.4.0).
    Je kunt kiezen tussen de *offline* of *web installer*. 
    Onze ervaring is dat de eerste (offline) versie vaak sneller werkt.
    Deze handleiding gaat ervan uit dat je de offline versie download (dat is een zip-file).
