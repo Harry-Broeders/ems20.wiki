@@ -35,8 +35,8 @@ Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten\_Leerd
 
 In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
 
-- De eindopdracht voor studiejaar 2023 - 2024: [Eindopdracht_2023.pdf](Opdrachten/Eindopdracht_2023.pdf)
-- De herkansing van de eindopdracht voor studiejaar 2023 - 2024: [Eindopdracht-Herk_2023.pdf](Opdrachten/Eindopdracht-Herk_2023.pdf)
+- De eindopdracht voor studiejaar 2024 - 2025: <!--[Eindopdracht_2024.pdf](Opdrachten/Eindopdracht_2024.pdf)-->*Volgt nog.*
+- De herkansing van de eindopdracht voor studiejaar 2024 - 2025: <!--[Eindopdracht-Herk_2024.pdf](Opdrachten/Eindopdracht-Herk_2024.pdf)-->*Volgt nog.*
 
 ## Tentamen
 Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* boek gebruikt mocht worden. Vanaf studiejaar 2019 - 2020 mag dit wel.
@@ -84,5 +84,5 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
     - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application User's Guide](https://www.ti.com/lit/pdf/swru473)
     - [Schema van het CC3220 LAUNCHXL board](CC3220S_Sch.PDF) Vooral belangrijk als je de ADC wilt gebruiken!
 - Documentatie POSIX API: [https://pubs.opengroup.org/onlinepubs/9699919799/](https://pubs.opengroup.org/onlinepubs/9699919799/)
-- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_5\_20\_00\_06/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_6_10_00_05/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
+- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_6\_10\_00\_05/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_6_10_00_05/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
 - Algemene informatie over MQTT: [https://www.hivemq.com/mqtt-essentials/](https://www.hivemq.com/mqtt-essentials/).
