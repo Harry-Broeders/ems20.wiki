@@ -66,7 +66,7 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
     - [9. Bitn\*\*ken](https://bytebucket.org/HR_ELEKTRO/cprog/wiki/Dictaat-C_ebook.pdf#chapter.9) 
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [http://c-faq.com/](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [http://en.cppreference.com/w/c](http://en.cppreference.com/w/c).
-- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf](https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf). In dit gratis boek kun je gedetailleerde informatie over C vinden.
+- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://inria.hal.science/hal-02383654v1/document](https://inria.hal.science/hal-02383654v1/document). In dit gratis boek kun je zeer gedetailleerde informatie over C vinden.
 - Extra informatie over het gebruik van `struct`s in C: [structs.htm](https://harrybroeders.bitbucket.io/CXX01/structs.htm).
 - Uitwerking van labopdracht 1.1.8: [priemgetallen.md](priemgetallen.md)
 - [CC3220S](https://www.ti.com/product/CC3220S#tech-docs) documentatie:
