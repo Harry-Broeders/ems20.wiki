@@ -72,10 +72,10 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
 - [CC3220S](https://www.ti.com/product/CC3220S#tech-docs) documentatie:
     - [CC3220 SimpleLink™ Wi-Fi® Wireless and Internet-of-Things Solution, a Single-Chip Wireless MCU datasheet](https://www.ti.com/lit/gpn/cc3220s)
     - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Technical Reference Manual](https://www.ti.com/lit/pdf/swru465)
-    - [Documentation Overview for SimpleLink™ CC32xx SDK](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/Documentation_Overview.html)
-    - [SimpleLink MCU SDK User's Guide](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/simplelink_mcu_sdk/Users_Guide.html)
+    - [Documentation Overview for SimpleLink™ CC32xx SDK](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_6_10_00_05/docs/Documentation_Overview.html)
+    - [SimpleLink MCU SDK User's Guide](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_6_10_00_05/docs/simplelink_mcu_sdk/Users_Guide.html)
     - [CC3200 Peripheral Driver Library User's Guide Documentation](http://software-dl.ti.com/ecs/cc31xx/APIs/public/cc32xx_peripherals/latest/html/index.html)
-    - [SimpleLink MCU SDK Driver API Reference](http://dev.ti.com/tirex/explore/content/simplelink_cc32xx_sdk_5_20_00_06/docs/drivers/doxygen/html/index.html)
+    - [SimpleLink MCU SDK Driver API Reference](http://dev.ti.com/tirex/explore/content/simplelink_cc32xx_sdk_6_10_00_05/docs/drivers/doxygen/html/index.html)
     - [CC3220 SimpleLink™ Wi-Fi® and Internet of Things Solution, a Single-Chip Wireless MCU. Getting Started Guide](https://www.ti.com/lit/pdf/swru461)
     - [CC3x20, CC3x35 Simple Link™ Wi-Fi® and Internet of Things Network Processor Programmer's Guide](https://www.ti.com/lit/pdf/swru455)
 - [CC3220 LAUNCHXL board](http://www.ti.com/tool/CC3220S-LAUNCHXL):
@@ -84,5 +84,5 @@ Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* bo
     - [SimpleLink™ Wi-Fi® CC3220 Out-of-Box Application User's Guide](https://www.ti.com/lit/pdf/swru473)
     - [Schema van het CC3220 LAUNCHXL board](CC3220S_Sch.PDF) Vooral belangrijk als je de ADC wilt gebruiken!
 - Documentatie POSIX API: [https://pubs.opengroup.org/onlinepubs/9699919799/](https://pubs.opengroup.org/onlinepubs/9699919799/)
-- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_5\_20\_00\_06/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_5_20_00_06/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
+- Documentatie MQTT Client library: [http://dev.ti.com/tirex/content/simplelink\_cc32xx\_sdk\_5\_20\_00\_06/docs/ns/html/group\_\_ti\_\_net\_\_mqtt\_\_MQTTClient.html](http://dev.ti.com/tirex/content/simplelink_cc32xx_sdk_6_10_00_05/docs/ns/html/group__ti__net__mqtt__MQTTClient.html).
 - Algemene informatie over MQTT: [https://www.hivemq.com/mqtt-essentials/](https://www.hivemq.com/mqtt-essentials/).
