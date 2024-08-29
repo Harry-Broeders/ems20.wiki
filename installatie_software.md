@@ -68,7 +68,7 @@ Let er op dat er **geen spaties** in de padnaam van de workspace mogen voorkomen
 
 ## SimpleLink CC32XX SDK 6.10
 
-We gaan de DSP algoritmes implementeren op de CC3220S Launchpad. Hiervoor hebben we de SimpleLink CC32XX *Software Development Kit* (SDK) nodig **versie 6.10**.
+Je zult een aantal voorbeeldprojecten krijgen die gebaseerd zijn op een specifieke versie van de softwarebibliotheek. We gebruiken hiervoor de SimpleLink CC32XX *Software Development Kit* (SDK) met **versie 6.10**.
 
 1. Download versie 6.10 van de SimpleLink CC32XX SDK van [https://bitbucket.org/HR_ELEKTRO/dis10/downloads/simplelink_cc32xx_sdk_6_10_00_05.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/simplelink_cc32xx_sdk_6_10_00_05.exe).
 
