@@ -97,7 +97,7 @@ int main(void)
 {
     bool isPriem[1000];
     size_t n = sizeof isPriem / sizeof isPriem[0];
-    initBoolArray(isPriem, size_t, true);
+    initBoolArray(isPriem, n, true);
     zeef(isPriem, n);
     printf("Alle priemgetallen < %d:\n", n);
     printBoolArrayTrueIndexes(isPriem, n);
