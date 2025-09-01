@@ -96,5 +96,5 @@ Je zult een aantal voorbeeldprojecten krijgen die gebaseerd zijn op een specifie
 Je hebt een terminal-emulatie programma nodig omdat veel van de demoprogramma's van TI gebruik maken van een (virtuele) terminalverbinding om statusinformatie en errors te rapporteren. 
 We hebben gekozen voor Tera Term omdat dit programma zelf herkent welke (virtuele) seriële poorten beschikbaar zijn.
 In de tutorials van TI wordt dit programma ook gebruikt.
-Je kunt het programma downloaden van [https://osdn.net/projects/ttssh2/releases/](https://osdn.net/projects/ttssh2/releases/).
+Je kunt het programma downloaden van [https://github.com/TeraTermProject/teraterm/releases/download/v5.4.1/teraterm-5.4.1.exe](https://github.com/TeraTermProject/teraterm/releases/download/v5.4.1/teraterm-5.4.1.exe).
 De installatie wijst zichzelf.
