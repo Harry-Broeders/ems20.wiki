@@ -38,6 +38,10 @@ In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst.
 - De eindopdracht voor studiejaar 2025 - 2026: <!--[Eindopdracht_2025.pdf](Opdrachten/Eindopdracht_2025.pdf)-->*Volgt nog.*
 - De herkansing van de eindopdracht voor studiejaar 2025 - 2026: <!--[Eindopdracht-Herk_2025.pdf](Opdrachten/Eindopdracht-Herk_2025.pdf)-->*Volgt nog.*
 
+### Screencast maken
+Voor het maken van een screencast voor de eindopdracht kun je de aanbevolen instellingen voor OBS Studio hier vinden: [OBS Screencast Instellingen](screencast.md).
+OBS studio is gratis te downloaden en vereist geen registratie: [https://obsproject.com/](https://obsproject.com/).
+
 ## Tentamen
 Hou er wel rekening mee dat bij de tentamens in studiejaar 2018 - 2019 *geen* boek gebruikt mocht worden. Vanaf studiejaar 2019 - 2020 mag dit wel.
 
