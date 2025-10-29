@@ -1,3 +1,5 @@
+Let op: pdf documenten openen soms niet wanneer je er op klikt. Openen in een nieuw venster werkt wel.
+
 # EMS20 - Embedded Systems 2
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "EMS20 - Embedded Systems 2" te verspreiden.
