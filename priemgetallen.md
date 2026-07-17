@@ -39,7 +39,7 @@ De flowchart voor de functie `zeef` is hieronder gegeven.
 
 ![Flowchart van functie zeef](zeef-zeef.png "Flowchart van functie zeef")
 
-Het C-programma dat de bovenstaande flowcharts implementeert en waarbij de versnellende maatregelen zijn doorgevoerd kun je hieronder vinden. De code kun je [hier](https://bitbucket.org/HR_ELEKTRO/ems20/raw/master/priemgetallen/progs/zeef.c) downloaden.
+Het C-programma dat de bovenstaande flowcharts implementeert en waarbij de versnellende maatregelen zijn doorgevoerd kun je hieronder vinden. De code kun je [hier](https://github.com/Harry-Broeders/ems20/refs/heads/master/priemgetallen/progs/zeef.c) downloaden.
 
 ```C
 #include <stdio.h>
