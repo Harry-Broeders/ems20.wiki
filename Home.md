@@ -1,6 +1,8 @@
 # EMS20 - Embedded Systems 2
 
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om aanvullend studiemateriaal voor de *niet meer bestaande* cursus "EMS20 - Embedded Systems 2" te verspreiden.
+Dit repository was bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om aanvullend studiemateriaal voor de *niet meer bestaande* cursus "EMS20 - Embedded Systems 2" te verspreiden.
+
+**Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2025-2026 gegeven en is vervangen door [EMS2](https://github.com/HR-ELEKTRO/ems2/wiki)**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/Harry-Broeders/ems20/issues) aan.
 
